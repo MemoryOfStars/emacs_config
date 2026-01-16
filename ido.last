@@ -1,0 +1,364 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/saas/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/cmd/" . "etc/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/" . "oa/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/appcache/" . "idp/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/" . "svc/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/" . "context/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/cmd/internal/" . "logic/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/base/" . "idp/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/" . "overlays/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/" . "kustomize/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/" . "kubernetes/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/" . "test/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/" . "internal/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/" . "model/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/db/" . "repository/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/" . "appcache/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/resolver/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/" . "logic/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/" . "internal/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/" . "svc/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/" . "org/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/" . "platform/")
+ ("/Users/mingxuan.gmx/code/oa-saas/" . "saas-server/")
+ ("/Users/mingxuan.gmx/code/" . "oa-saas/")
+ ("/Users/mingxuan.gmx/" . ".emacs.d/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/internal/" . "logic/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/" . "internal/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/internal/" . "logic/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/" . "internal/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/" . "cmd/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/" . "idp/")
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/" . "app/")
+ ("/Users/mingxuan.gmx/code/im-server/internal/rpc/" . "search/")
+ ("/Users/mingxuan.gmx/code/im-server/internal/" . "rpc/")
+ ("/Users/mingxuan.gmx/code/im-server/" . "config/")
+ ("/Users/mingxuan.gmx/code/go_test/docker_test/" . "1/")
+ ("/Users/mingxuan.gmx/code/go_test/" . "docker_test/")
+ ("/Users/mingxuan.gmx/code/weaviate/adapters/handlers/graphql/local/" . "aggregate/")
+ ("/Users/mingxuan.gmx/code/weaviate/adapters/handlers/graphql/" . "local/")
+ ("/Users/mingxuan.gmx/code/weaviate/adapters/handlers/" . "graphql/")
+ ("/home/mingxuan.gmx/code/vector_store_master/aitheta2/src/" . "aitheta2/")
+ ("/home/mingxuan.gmx/code/vector_store_master/aitheta2/" . "src/")
+ ("/home/mingxuan.gmx/code/vector_store_master/proxima2/tests/" . "qc/")
+ ("/home/mingxuan.gmx/code/vector_store_master/proxima2/src/" . "qc/")
+ ("/home/mingxuan.gmx/code/vector_store_master/proxima2/" . "src/")
+ ("/home/mingxuan.gmx/code/vector_store_master/" . "proxima2/")
+ ("/home/mingxuan.gmx/code/proxima2/aitheta2/src/" . "aitheta2/")
+ ("/home/mingxuan.gmx/code/proxima2/aitheta2/" . "src/")
+ ("/home/mingxuan.gmx/code/vector_store/proxima2/tests/" . "qc/")
+ ("/home/mingxuan.gmx/code/vector_store/ailego/src/ailego/" . "math/")
+ ("/home/mingxuan.gmx/code/vector_store/ailego/src/" . "ailego/")
+ ("/home/mingxuan.gmx/code/vector_store/ailego/" . "src/")
+ ("/home/mingxuan.gmx/.emacs.d/" . "lisp/")
+ ("/home/" . "mingxuan.gmx/")
+ ("/home/mingxuan.gmx/code/vector_store/aitheta2/src/aitheta2/" . "plugin/")
+ ("/home/mingxuan.gmx/code/vector_store/aitheta2/src/" . "aitheta2/")
+ ("/home/mingxuan.gmx/code/vector_store/aitheta2/" . "src/")
+ ("/home/mingxuan.gmx/code/vector_store/proxima2/src/" . "hnsw/")
+ ("/home/mingxuan.gmx/code/vector_store/proxima2/" . "tests/")
+ ("/home/mingxuan.gmx/code/vector_store/" . "ailego/")
+ ("/home/mingxuan.gmx/" . "code/")
+ ("/home/mingxuan.gmx/dev_dir/config_offline/0/" . "schemas/")
+ ("/home/mingxuan.gmx/dev_dir/" . "offline_workdir_hybrid/")
+ ("/home/mingxuan.gmx/code/test_dir/" . "output/")
+ ("/home/mingxuan.gmx/code/" . "vector_store_master/")
+ ("/home/mingxuan.gmx/code/proxima2/proxima2/src/" . "hnsw/")
+ ("/home/mingxuan.gmx/code/proxima2/proxima2/" . "src/")
+ ("/home/mingxuan.gmx/code/proxima2/" . "aitheta2/")
+ ("/home/duanwenyi.dwy/ops_code/bumblebee/service/" . "test/")
+ ("/home/duanwenyi.dwy/ops_code/bumblebee/" . "service/")
+ ("/home/duanwenyi.dwy/old_code/opensearch/free_schema/free_schema/" . "qrs/")
+ ("/home/duanwenyi.dwy/old_code/opensearch/flib_for_magician/flib/magician_feature/" . "test/")
+ ("/home/duanwenyi.dwy/alibaba/turing_script/" . "ops/")
+ ("/home/duanwenyi.dwy/old_code/opensearch/formula/formula/" . "common/")
+ ("/home/duanwenyi.dwy/old_code/opensearch/formula/" . "formula/")
+ ("/home/duanwenyi.dwy/old_code/opensearch/" . "formula/")
+ ("/home/duanwenyi.dwy/alibaba/aios/build_service/build_service/" . "processor/")
+ ("/home/duanwenyi.dwy/alibaba/aios/build_service/" . "build_service/")
+ ("/home/duanwenyi.dwy/alibaba/aios/" . "build_service/")
+ ("/home/duanwenyi.dwy/alibaba/" . "aios/")
+ ("/home/duanwenyi.dwy/" . "alibaba/")
+ ("/etc/" . "sysconfig/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/Users/mingxuan.gmx/"
+ "/Users/mingxuan.gmx/code/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/logic/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/cmd/etc/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/saas/cmd/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/cmd/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/logic/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/model/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/svc/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/model/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/org/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/tenant/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/logic/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/context/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/common/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/appcache/idp/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/idp/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/db/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/svc/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/encrypt/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/user/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/test/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/tenant-config/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/etc/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/config/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/scripts/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/docker/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/base/idp/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/dev/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/logs/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/model/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/server/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/db/repository/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/platform/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/utils/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/internal/logic/"
+ "/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/internal/logic/"
+ "/Users/mingxuan.gmx/code/im-server/internal/rpc/search/"
+ "/Users/mingxuan.gmx/code/im-server/config/"
+ "/Users/mingxuan.gmx/code/go_test/docker_test/1/"
+ "/Users/mingxuan.gmx/code/go_test/docker_test/"
+ "/Users/mingxuan.gmx/code/go_test/"
+ "/Users/mingxuan.gmx/code/weaviate/adapters/handlers/graphql/local/aggregate/"
+ "/home/mingxuan.gmx/code/vector_store/proxima2/src/hnsw/"
+ "/home/mingxuan.gmx/code/vector_store/proxima2/src/oswg/"
+ "/home/mingxuan.gmx/code/vector_store/ailego/src/ailego/math/"
+ "/home/mingxuan.gmx/code/vector_store/proxima2/tests/qc/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ ".emacs"
+ "db_search"
+ "device.go"
+ "oa-gateway-docker.yaml"
+ "main.go"
+ "employee_card_logic.go"
+ "org_employee_field_values.go"
+ "servicecontext.go"
+ "org_model.go"
+ "org_service.proto"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/Users/mingxuan.gmx/code/go_test/" (26971 25495 710863 635000) "hello" "go.sum" "fast_sort.go" "test.go" "coroutine.go" "docker_test/" "hello.go" "min_heap.go" "go.mod" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/platform/" (26984 44694 971847 132000) "platform_version_remind.pb.validate.go" "platform_service_grpc.pb.go" "platform_service.pb" "platform_service.pb.validate.go" "platform_version_remind_grpc.pb.go" "platform_version_remind.proto" "platform_version_remind.pb.go" "platform_service.proto" "platform_service.pb.go" "platform_version_remind.pb" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/server/" (26983 24112 853455 166000) "loginserver.go" "loginlogserver.go" "logoutserver.go" "usercompanyserver.go" "identifyserver.go" "deviceserver.go" "tokenserver.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/base/idp/" (26983 24112 867260 478000) "configmap.yaml" "kustomization.yaml" "deployment.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/config/" (26983 24112 865947 89000) "dev-services.conf" "registry.conf" "services.conf" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/etc/" (26983 24112 849456 465000) "idp-local.yaml" "idp-docker.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/tenant-config/" (26984 22370 825543 876000) "watch.go" "callback_protection_test.go" "pulsar_consumer.go" "testutil_redis.go" "integration_test.go" "config_test.go" "basic_test.go" "redis_writeback_test.go" "pulsar_handler.go" "README.md" "redis_writeback.go" "go.sum" "client.go" "keys.go" "types.go" "pulsar_test.go" "multi_node_notification.md" "architecture_flow.md" "config_update_consumer_test.go" "go.mod" "config.go" "demo/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/test/" (26984 22370 821024 644000) "contacts-service-patch.yaml" "file-patch.yaml" "notify-service-patch.yaml" "auth-patch.yaml" "auth-service-patch.yaml" "user-config-patch.yaml" "file-service-patch.yaml" "idp-patch.yaml" "platform-service-patch.yaml" "resolver-patch.yaml" "oa-gateway-service-patch.yaml" "user-service-patch.yaml" "auth-config-patch.yaml" "schedule-patch.yaml" "org-service-patch.yaml" "clusterrolebinding-patch.yaml" "task-patch.yaml" "schedule-service-patch.yaml" "contacts-patch.yaml" "notify-patch.yaml" "resolver-service-patch.yaml" "tenant-bff-service-patch.yaml" "report-service-patch.yaml" "oa-gateway-config-patch.yaml" "tenant-bff-patch.yaml" "platform-patch.yaml" "tenant-service-patch.yaml" "task-service-patch.yaml" "resolver-config-patch.yaml" "collab-bff-config-patch.yaml" "tenant-config-patch.yaml" "file-config-patch.yaml" "idp-service-patch.yaml" "org-patch.yaml" "report-patch.yaml" "tenant-bff-config-patch.yaml" "saas-gateway-patch.yaml" "saas-gateway-config-patch.yaml" "notify-config-patch.yaml" "tenant-patch.yaml" "user-patch.yaml" "collab-bff-patch.yaml" "search-patch.yaml" "kustomization.yaml" "report-config-patch.yaml" "org-config-patch.yaml" "platform-config-patch.yaml" "metadata-patch.yaml" "metadata-service-patch.yaml" "collab-bff-service-patch.yaml" "schedule-config-patch.yaml" "contacts-config-patch.yaml" "idp-config-patch.yaml" "task-config-patch.yaml" "oa-gateway-patch.yaml" "saas-gateway-service-patch.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/user/" (26984 18344 423398 476000) "user_service.pb.go" "user_service.proto" "user_service.pb" "user_service_grpc.pb.go" "user_service.pb.validate.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/encrypt/" (26984 22370 822426 871000) "aes_test.go" "aes.go" "rsa.go" "rsa_test.go" "encrypt.go" "encrypt_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/idp/" (26984 18344 363831 66000) "idp_service.pb.go" "idp_service.proto" "idp_service.pb.validate.go" "idp_service_grpc.pb.go" "idp_service.pb" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/appcache/idp/" (26984 23117 116096 831000) "helper.go" "keys.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/logic/" (26984 61550 809901 147000) "tenant_task_logic.go" "tenant_audit_log_logic.go" "config_info_logic.go" "tenant_bot_logic_test.go" "scratch.json" "createlogic.go" "tenant_bot_logic.go" "config_info_logic_test.go" "updatelogic.go" "tenant_audit_event_types_data.go" "menu_info_logic.go" "listlogic.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/model/" (26985 40133 811129 597000) "org_invited.go" "org_upload.go" "org_unit.go" "org_employee_executive.go" "org_employee_import_record.go" "org_company.go" "field_config.go" "org_employee_field_values.go" "org_card_sign.go" "org_unit_test.go" "multi_tx_handlers.go" "constants.go" "field_config_test.go" "org_position_employee.go" "org_unit_employee.go" "models.go" "org_company_user.go" "org_position.go" "org_keyword_index.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/logic/" (26985 46436 894118 138000) "employee_phone_logic.go" "employee_account_logic_test.go" "services/" "employee_client_config_logic.go" "company_cache.go" "orglogic.go" "fieldtypes/" "direct_superior_logic.go" "keyword_index.go" "employee_card_logic.go" "employee_import_logic.go" "org_list_logic.go" "employee_create_logic_test.go" "employee_permission_logic.go" "employee_im_logic.go" "employee_account_logic.go" "employee_config_logic.go" "org_invite.go" "employee_email_logic.go" "employee_create_logic.go" "employee.go" "employee_card_sign_logic.go" "employee_query_logic_test.go" "employee_cache.go" "employee_im_logic_test.go" "employee_permission_logic_test.go" "pinglogic.go" "positionlogic.go" "audit_log_logic.go" "im_notify.go" "employee_email_plain_logic.go" "employee_query_logic.go" "employee_card_logic_test.go" "org_unit_cache.go" "employee_org_logic.go" "logic_test_helper.go" "org_group_logic.go" "employee_sms_logic.go" "employee_field_logic.go" "org_unit_logic.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/cmd/etc/" (26985 43875 310026 379000) "oa-gateway-docker.yaml" "oa-gateway-local.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/logic/" (26985 46105 671486 170000) "kms.go" "user_login_statistic.go" "login_org.go" "login.go" "identify.go" "batch_get_reg_user_id_logic.go" "user_company.go" "login_logs.go" "common.go" "set_password.go" "device_test.go" "device.go" "tokenlogic.go" "multi_factor_login.go" "tenant_audit_log_helper.go" "get_reg_user_id_logic.go" "identity_account.go" "user_company_cache.go" "totp.go" "logout.go" "login_device_async.go" "user_company_dispatcher.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/" (26985 47742 646907 225000) ".viminfo" ".gitconfig" ".aws/" "Downloads/" ".rediscli_history" ".spacemacs" ".mysql_history" ".goctl/" ".spacemacs.env" "Documents/" ".Trash/" ".emacs" "Movies/" ".ssh/" "Public/" ".dlv/" ".emacs.d/" ".lesshst" "Library/" "Desktop/" ".zsh_history" "code/" "Postman/" "Pictures/" ".mongodb/" ".zshrc" ".sogouinput/" ".CFUserTextEncoding" ".DS_Store" "go/" ".docker/" "Music/" ".config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/.emacs.d/" (26985 47582 81735 404000) "auto-complete.el" "ede-projects.el" "xcscope.el" "%backup%~" "#ido.last#" "guorj/" "elpa/" ".emacs" "sourcepair.el" "magit/" "markdown-mode.el" "bookmarks" ".emacs.desktop.lock" "astyle" "irony/" "twilight-theme.el" "cuda-mode.el" ".emacs.desktop" "auto-save-list/" "transient/" "tramp" "docbook-xml-mode.el" "fuzzy.el" "auto-complete-config.el" "abbrev_defs" "vespa-style.el" "popup.el" "eshell/" "lisp/" "evil/" "tutorial/" "ac-dict/" "ido.last" "tty-dark-theme.el" "ac-comphist.dat" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/saas/cmd/" (26965 18606 293734 159000) "main.go" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/saas/" (26961 65285 933816 560000) "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/" (26961 65285 931820 124000) "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/" (26961 65285 933621 498000) "saas/" "oa/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/org/" (26985 39563 624324 876000) "org_service_grpc.pb.go" "org_card_service.pb.validate.go" "org_service.pb" "org_card_service.pb" "org_service.proto" "org_service.pb.go" "org_card_service_grpc.pb.go" "org_card_service.pb.go" "org_card_service.proto" "org_service.pb.validate.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/svc/" (26965 18606 309686 876000) "servicecontext.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/" (26984 22370 800338 621000) "main.go" "internal/" "etc/" "Dockerfile" "test/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/tenant/" (26984 54451 763252 450000) "tenant_config.pb" "tenant_config_service.proto" "tenant_config_service.pb.go" "tenant_bot_service.proto" "tenant_bot_service.pb.go" "tenant_task_service_grpc.pb.go" "tenant_service_grpc.pb.go" "tenant_config.pb.validate.go" "tenant_config_service_grpc.pb.go" "tenant_service.pb.validate.go" "tenant_audit_log.proto" "tenant_audit_log_service.pb.go" "tenant_config_service.pb.validate.go" "tenant_audit_log.pb.go" "tenant_task_service.pb.validate.go" "tenant_audit_log_service.proto" "tenant_task_service.pb" "tenant_service.pb" "tenant_config.proto" "tenant_audit_log.pb.validate.go" "tenant_config.pb.go" "tenant_audit_log_service.pb" "tenant_audit_log.pb" "tenant_config_service.pb" "tenant_menu_service.pb.go" "tenant_menu_service.proto" "tenant_bot_service.pb.validate.go" "tenant_bot_service.pb" "tenant_menu_service_grpc.pb.go" "tenant_task_service.proto" "tenant_menu_service.pb.validate.go" "tenant_task_service.pb.go" "tenant_service.proto" "tenant_audit_log_service.pb.validate.go" "tenant_service.pb.go" "tenant_menu_service.pb" "tenant_bot_service_grpc.pb.go" "tenant_audit_log_service_grpc.pb.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/context/" (26976 52845 589766 820000) "context.go" "context_test.go" "README.md" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/" (26984 22370 799671 898000) "main.go" "utils/" "internal/" "etc/" "Dockerfile" "test/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/common/" (26961 65286 137105 455000) "auth_codes.go" "header.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/" (26984 43253 64615 838000) "pkg/" ".git/" "doc/" ".gitignore" "logs/" "README.md" ".gitmodules" ".golangci.yml" "go.sum" "internal/" "deploy/" "Makefile" "config/" "bin/" "proto/" "app/" "tools/" "go.mod" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/appcache/" (26983 24112 874692 62000) "idp/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/" (26984 18344 190543 993000) ".git" "im/" "request_option/" ".gitignore" "third_party/" "README.md" "go.sum" "platform/" "Makefile" "swagger/" "go.mod" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/user/cmd/internal/" (26961 65286 59418 778000) "svc/" "server/" "logic/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/user/cmd/internal/logic/" (26983 24112 865569 341000) "user_setting.go" "time_zone_keyword_index_test.go" "userlogic.go" "user_company.go" "common.go" "registerlogic.go" "national_code.go" "time_zone_keyword_index.go" "time_zone.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/db/" (26983 24112 876289 339000) "mysql_helper.go" "migration/" "migration_helper.go" "repository/" "tenant/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/" (26983 24112 874601 303000) "appcache/" "client/" "db/" "tenant-config/" "utils/" "txflow/" "discovery/" "constants/" "config/" "cache/" "response/" "logger/" "validator/" "crypto/" "transaction/" "middleware/" "metrics/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/svc/" (26961 65286 52715 202000) "servicecontext.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/" (26976 46736 716050 19000) "svc/" "server/" "logic/" "mock/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/" (26983 24112 840583 387000) "approval/" "gateway/" "resolver/" "metadata/" "report/" "bff/" "task/" "search/" "user/" "platform/" "contacts/" "org/" "auth/" "file/" "schedule/" "notify/" "idp/" "tenant/" "demo/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/cmd/internal/logic/" (26983 24055 504188 740000) "version_remind_logic.go" "create_tenant_handlers/" "email_code_logic.go" "tenant_logic.go" "create_tenant_coordinator.go" "user_login_logic.go" "operation_audit_export_logic.go" "operation_audit_logic.go" "pinglogic.go" "login_log_logic.go" "platform_user_logic.go" "update_tenant_logic.go" "ip_address_logic.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/" (26961 65286 16267 708000) "errors/" "model/" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/cmd/" (26963 16906 839848 244000) "main.go" "internal/" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/cmd/internal/" (26961 65286 11458 830000) "svc/" "server/" "logic/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/user/" (26961 65286 61740 976000) "errors/" "model/" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/user/cmd/" (26963 16906 841965 310000) "main.go" "internal/" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/" (26980 26695 54634 187000) "weaviate/" "go_test/" "go-zero/" "oa-saas/" "db_search" "brew_install.sh" "im-server/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/" (26961 65286 54877 195000) "errors/" "model/" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/" (26963 16906 841582 687000) "main.go" "internal/" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/tenant/cmd/internal/" (26961 65286 52620 667000) "consumer/" "svc/" "server/" "logic/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/" (26976 48541 484542 640000) "approval/" "resolver/" "metadata/" "report/" "bff/" "task/" "search/" "user/" "platform/" "contacts/" "org/" "auth/" "file/" "schedule/" "notify/" "idp/" "tenant/" "demo/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/docker/" (26963 16906 842255 56000) ".env.example" "docker-compose.yml" "docker-compose.selective.yml.example" "docker-compose.dev.yml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/model/" (26975 13015 304131 163000) "login_device.go" "login_logs.go" "idp_identity_mfa_setting.go" "idp_identity_binding_log.go" "constants.go" "idp_identity_totp_secret.go" "idp_identity_bingding.go" "models.go" "idp_identity_account.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/scripts/" (26961 65286 121116 946000) "update-configmap.sh" "docker-build.sh" "manage-service.sh" "check-err-code.sh" "deploy-local.sh" "deploy-swagger.sh" "deploy-kustomize.sh" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/" (26961 65286 76765 182000) "base/" "overlays/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/base/" (26961 65286 76050 173000) "resolver/" "metadata/" "oa-gateway/" "report/" "tenant-bff/" "task/" "saas-gateway/" "search/" "clusterrole.yaml" "user/" "platform/" "contacts/" "kustomization.yaml" "org/" "auth/" "file/" "collab-bff/" "schedule/" "notify/" "idp/" "tenant/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/" (26961 65286 119197 251000) "kubernetes/" "scripts/" "docker/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/" (26961 65286 115367 803000) "kustomize/" "swagger-ui/" "tools/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/dev/" (26961 65286 84299 71000) "contacts-service-patch.yaml" "file-patch.yaml" "notify-service-patch.yaml" "auth-patch.yaml" "auth-service-patch.yaml" "file-service-patch.yaml" "idp-patch.yaml" "platform-service-patch.yaml" "resolver-patch.yaml" "oa-gateway-service-patch.yaml" "user-service-patch.yaml" "schedule-patch.yaml" "org-service-patch.yaml" "clusterrolebinding-patch.yaml" "task-patch.yaml" "schedule-service-patch.yaml" "contacts-patch.yaml" "notify-patch.yaml" "resolver-service-patch.yaml" "tenant-bff-service-patch.yaml" "report-service-patch.yaml" "tenant-bff-patch.yaml" "platform-patch.yaml" "tenant-service-patch.yaml" "task-service-patch.yaml" "idp-service-patch.yaml" "org-patch.yaml" "report-patch.yaml" "saas-gateway-patch.yaml" "tenant-patch.yaml" "user-patch.yaml" "collab-bff-patch.yaml" "search-patch.yaml" "kustomization.yaml" "metadata-config-patch.yaml" "metadata-patch.yaml" "metadata-service-patch.yaml" "collab-bff-service-patch.yaml" "oa-gateway-patch.yaml" "saas-gateway-service-patch.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/deploy/kubernetes/kustomize/overlays/" (26961 65286 104656 196000) "dev/" "test/" "prod/" "prev/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/test/" (26974 27831 981261 503000) "method_rate_limiter_test.go" "rate_limiter_test.go" "identity_binding_init_test.go" "get_org_login_devices_test.go" "list_login_history_test.go" "login_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/test/" (26974 27808 42600 430000) "login_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/errors/" (26961 65285 951593 40000) "errcode.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/utils/" (26964 52477 554452 393000) "token_utils.go" "array.go" "uuid.go" "token_utils_test.go" "session_utils_test.go" "utils.go" "keyword_index_utils.go" "session_utils.go" "logger.go" "uuid_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/gateway/oa/cmd/" (26965 17898 436346 457000) "main.go" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/" (26961 65286 150808 678000) "interceptor/" "metadata/" "casbin/" "encrypt/" "errors/" "gormx/" "common/" "utils/" "constants/" "trace/" "context/" "middleware/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/db/repository/" (26961 65286 163943 594000) "base_repository_test.go" "gormx/" "base_repository.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/internal/middleware/" (26965 17898 470452 969000) "gorm_router.go" "forward_header.go" "auth.go" "platform_auth.go" "auth_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/" (26963 34149 544368 864000) "main.go" "sma-call-status-lambda/" "internal/" "etc/" "Dockerfile" "test/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/etc/" (26972 44135 826202 854000) "notify-docker.yaml" "aws-email-templates/" "notify-local.yaml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/logs/" (26972 44776 531635 927000) "auth.log" "tenant-bff.log" "oa-gateway.log" "resolver.log" "org.log" "collab-bff.log" "platform.log" "user.log" "file.log" "notify.log" "tenant.log" "report.log" "idp.log" "contacts.log" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/resolver/cmd/internal/svc/" (26972 42311 123824 9000) "servicecontext.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/resolver/cmd/" (26963 16906 840344 549000) "main.go" "internal/" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/resolver/" (26961 65286 32404 264000) "model/" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/utils/" (26961 65285 951289 121000) "utils.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/cmd/internal/config/" (26961 65285 937738 835000) "config.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/pkg/client/mq/pulsar/" (26961 65286 155476 992000) "consumer_group.go" "integration_test.go" "pulsar_test.go" "producer.go" "trace.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/" (26961 65286 1910 452000) "errors/" "model/" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/model/" (26961 65285 992904 463000) "org_model.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/" (26961 65285 994110 877000) "model/" "svc/" "server/" "txflow/" "logic/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/go_test/docker_test/" (26963 12853 287147 22000) "2/" "3/" "1/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/go_test/docker_test/1/" (26963 12853 288924 426000) "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/config/" (26958 21805 970186 466000) "openim-rpc-conversation.yml" "auth-key.yml" "webhooks.yml" "prometheus.yml" "openim-crontask.yml" "openim-rpc-search.yml" "openim-rpc-friend.yml" "alertmanager.yml" "openim-api.yml" "openim-push.yml" "elasticsearch.yml" "openim-rpc-user.yml" "openim-rpc-admin.yml" "openim-rpc-third.yml" "grafana-template/" "openim-rpc-auth.yml" "openim-msggateway.yml" "email.tmpl" "share.yml" "redis.yml" "openim-rpc-group.yml" "discovery.yml" "openim-rpc-core.yml" "local-cache.yml" "mongodb.yml" "minio.yml" "instance-down-rules.yml" "openim-msgtransfer.yml" "notification.yml" "pulsar.yml" "openim-rpc-msg.yml" "log.yml" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/internal/rpc/search/" (26958 22211 166824 794000) "es_client.go" "cache_concurrent_test.go" "pulsar_consumer_messages.go" "pulsar_consumer_groups.go" "search_rpc.go" "panic_recovery.go" "single_chat_cache.go" "recent_contacts.go" "es_indices.go" "admin_sync_handler.go" "search.go" "search_es_admin.go" "joined_groups_cache.go" "search_history.go" "es_admin.go" "debug_info.go" "es_mapping_validator.go" "recent_groups.go" "search_impl.go" "group_chat_cache.go" "panic_recovery_test.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/internal/logic/" (26962 10118 27243 841000) "pinglogic.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/idp/" (26961 65285 954383 684000) "errors/" "model/" "README.md" "test/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/" (26961 65246 651950 149000) "saas-server/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/internal/logic/" (26961 65285 964885 420000) "dispatcherLogic.go" "pinglogic.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/cmd/internal/" (26961 65285 965640 140000) "svc/" "server/" "logic/" "config/" "infra/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/notify/" (26961 65285 968053 152000) "errors/" "model/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/internal/" (26961 65286 37566 904000) "svc/" "server/" "logic/" "config/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/cmd/" (26961 65286 37803 415000) "main.go" "internal/" "etc/" "Dockerfile" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/oa-saas/saas-server/app/search/" (26961 65286 38179 507000) "errors/" "model/" "cmd/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/oa-saas/protocol/platform/idp/" (26955 25155 96063 181000) "idp_service.pb.go" "idp_service.proto" "idp_service.pb.validate.go" "idp_service_grpc.pb.go" "idp_service.pb" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/internal/rpc/" (26954 20731 219775 41000) "conversation/" "space/" "search/" "user/" "admin/" "incrversion/" "third/" "group/" "auth/" "msg/" "relation/" "ihive-core/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/internal/" (26954 20731 221985 428000) "msggateway/" "rpc/" "api/" "push/" "msgtransfer/" "tools/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/im-server/" (26958 334 343434 770000) "pkg/" "deployments/" "start-mock-saas.sh" "test.sh" ".git/" "build/" "config-local/" ".gitattributes" "_output/" "version/" ".gitignore" "logs/" "docker-compose-test.yml" ".dockerignore" "go.sum" "internal/" "Makefile" "config/" "oa-saas/" "test/" "tools/" "go.mod" ".cursor/" "cmd/" "../" "./")
+
+ ("/Users/" (26897 36416 543812 817000) "Shared/" ".localized" "mingxuan.gmx/" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/weaviate/adapters/handlers/graphql/local/aggregate/" (26954 1891 111222 222000) "multi_tenancy.go" "sparse_search.go" "helpers_for_test.go" "resolver.go" "resolver_test.go" "explore_argument.go" "aggregate.go" "hybrid_search.go" "properties.go" "../" "./")
+
+ ("/Users/mingxuan.gmx/code/weaviate/adapters/handlers/graphql/local/" (26954 1891 125233 789000) "resolver.go" "explore/" "local.go" "get/" "aggregate/" "common_filters/" "local_component_test.go" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

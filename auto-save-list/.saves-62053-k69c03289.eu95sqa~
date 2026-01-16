@@ -1,0 +1,16 @@
+/tmp/perf-99859.map
+/tmp/#perf-99859.map#
+/home/duanwenyi.dwy/aios/aios/cava/testdata/config/cava_jit_benchmark_config.json
+/home/duanwenyi.dwy/aios/aios/cava/testdata/config/#cava_jit_benchmark_config.json#
+/home/duanwenyi.dwy/aios/aios/cava/cava/jit/PerfJITEventListener.cpp
+/home/duanwenyi.dwy/aios/aios/cava/cava/jit/#PerfJITEventListener.cpp#
+/home/duanwenyi.dwy/aios/aios/cava/cava/codegen/CavaModule.cpp
+/home/duanwenyi.dwy/aios/aios/cava/cava/codegen/#CavaModule.cpp#
+/home/duanwenyi.dwy/aios/package/khronos/graph.dot.part
+/home/duanwenyi.dwy/aios/package/khronos/#graph.dot.part#
+/home/duanwenyi.dwy/aios/package/khronos/graph.dot
+/home/duanwenyi.dwy/aios/package/khronos/#graph.dot#
+/home/duanwenyi.dwy/tmp/khronos_depend_graph
+/home/duanwenyi.dwy/tmp/#khronos_depend_graph#
+/home/duanwenyi.dwy/aios/package/khronos/test_and_upload.sh
+/home/duanwenyi.dwy/aios/package/khronos/#test_and_upload.sh#

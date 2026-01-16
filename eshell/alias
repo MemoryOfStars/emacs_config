@@ -1,0 +1,4 @@
+alias nil  $*
+alias l ll $*
+alias ll ls -l $*
+alias c ls $*

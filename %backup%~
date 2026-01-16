@@ -1,0 +1,20 @@
+--storage-driver=overlay
+--exec-opt native.cgroupdriver=systemd
+--live-restore=true
+--bridge=none
+# incase rolling back
+--graph=/home/t4/docker
+--log-opt max-size=25m
+--log-opt max-file=4
+--registry-mirror=http://reg.docker.alibaba-inc.com@http://et2.mirror.reg.docker.alibaba-inc.com
+--insecure-registry reg.docker.alibaba-inc.com
+-H tcp://127.0.0.1:4243
+-H unix:///var/run/docker.sock
+#--tlsverify --tlscacert=/root/.dockercert/ca.pem --tlscert=/root/.dockercert/cert.pem --tlskey=/root/.dockercert/key.pem
+# incase ip conflicts
+--must-requested-ip
+# use dragonfly to pull images
+--http-proxy=http://127.0.0.1:9375
+--set-env EmbedPlugins=alinet,tmpfs,alilocal:CgroupMount=no
+--disable-legacy-registry
+--iptables=false

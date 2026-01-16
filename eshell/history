@@ -1,0 +1,128 @@
+ls
+cd platform/tenant/
+ls
+cd ..
+ls
+cd ...
+cd proto/
+ls
+ls
+cd ..
+cd deploy/kubernetes/kustomize/overlays/
+ls
+cd test/
+ls
+ls
+cd ..
+ls
+cd ...
+cd ...
+ls
+cd app/
+ls
+cd idp/
+ls
+cd cmd/internal/logic/
+ls
+device.go                       identity_account.go       login_logs.go          set_password.go             user_company.go        
+cd .....
+cd idp/
+ls
+cd cmd/
+ls
+cd internal/
+ls
+cd logic/
+ls
+cd ....
+cd ..
+ls
+cd notify/
+ls
+cd cmd/
+l
+cd internal/
+ls
+cd logic/
+ls
+cd ...
+cd ...
+cd idp
+ls
+cd ..
+ls
+cd user/
+ls
+cd cmd/
+ls
+ls
+cd internal/
+ls
+cd logic/
+ls
+cd ..
+cd ...
+ls
+cd -
+ls
+cd logic/
+ls
+cd ....
+cd ..
+ls
+cd platform/
+ls
+cd cmd/internal/
+ls
+git branch -v
+git checkout main
+git fetch origin main
+git rebase origin/main
+git rebase --abort
+git rebase origin/main
+python
+brew install python
+git rebase --skip
+git fetch origin main
+git rebase origin/main
+git branch -v
+git fetch origin feature/custom_field
+git checkout feature/custom_field
+cd ....
+cd ..
+cd proto/
+slc
+ls
+ls
+git fetch origin sp10
+git rebase origin/sp10
+ls
+cd ..
+ls
+ls
+git checkout -b feature/feature/custom_field
+git branch -v
+git checkout -b feature/custom_field
+git branch -D feature/feature/custom_field
+git checkout feature/custom_field
+git checkout -D feature/feature/custom_field
+git branch -D feature/feature/custom_field
+git branch -v
+cd proto/
+ls
+git checkout -b feature/custom_field
+ls
+cd platform/
+ls
+cd tenant/
+ls
+ls
+ls
+cd .emacs.d/
+ls
+ls
+cd ..
+cd .emacs.d/
+ls
+find . -iname "sql.el"
+find . -iname "*sql*"

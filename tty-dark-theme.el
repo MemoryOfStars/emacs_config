@@ -1,0 +1,31 @@
+(deftheme tty-dark
+  "Created 2022-04-20.")
+
+(custom-theme-set-faces
+ 'tty-dark
+ '(mouse ((t (:foreground "black"))))
+ '(cursor ((t (:background "red"))))
+ ;; '(border ((t (:foreground "blue"))))
+ '(bold ((t (:underline t :background "black" :foreground "white"))))
+ '(bold-italic ((t (:underline t :foreground "white"))))
+ ;; '(font-lock-builtin-face ((t (:foreground "blue"))))
+ '(font-lock-comment-face ((t (:foreground "cyan"))))
+ '(font-lock-constant-face ((t (:foreground "magenta"))))
+ '(font-lock-function-name-face ((t (:foreground "cyan"))))
+ '(font-lock-keyword-face ((t (:foreground "red"))))
+ '(font-lock-string-face ((t (:foreground "green"))))
+ '(font-lock-type-face ((t (:foreground "yellow"))))
+ ;; '(font-lock-variable-name-face ((t (:foreground "blue"))))
+ '(font-lock-warning-face ((t (:bold t :foreground "magenta"))))
+ ;; '(highlight ((t (:background "blue" :foreground "yellow"))))
+ '(info-node ((t (:italic t :bold t))))
+ '(info-xref ((t (:bold t))))
+ '(italic ((t (:underline t :background "red"))))
+ ;; '(mode-line ((t (:background "white" :foreground "blue"))))
+ '(mode-line-buffer-id ((t (:background "white" :foreground "red"))))
+ '(region ((t (:background "white" :foreground "black"))))
+ ;; '(secondary-selection ((t (:background "blue"))))
+ '(underline ((t (:underline t))))
+ '(default ((t (:background "black" :foreground "white")))))
+
+(provide-theme 'tty-dark)

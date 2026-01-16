@@ -1,0 +1,707 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/ssd/shenfu/cava_mock_test/mainse/code/" . "scorer/")
+ ("/ssd/shenfu/cava_mock_test/mainse/" . "code/")
+ ("/ssd/shenfu/cava_mock_test/" . "mainse/")
+ ("/ssd/shenfu/usr/local/conf/ha/" . "mainse_algo_build/")
+ ("/ssd/shenfu/usr/local/conf/" . "ha/")
+ ("/ssd/shenfu/usr/local/" . "conf/")
+ ("/ssd/shenfu/usr/" . "local/")
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/" . "mainse_excellent_search/")
+ ("/ssd/shenfu/rs_mainse_online_search_config/cava/" . "scorer/")
+ ("/ssd/shenfu/rs_mainse_online_search_config/" . "cava/")
+ ("/ssd/shenfu/rs_mainse_offline_config/clusters/" . "merge/")
+ ("/ssd/shenfu/" . "cava_mock_test/")
+ ("/ssd/" . "shenfu/")
+ ("/ssd/shenfu/rs_mainse_offline_config/" . "schemas/")
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/turing/" . "qrs/")
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/" . "ops/")
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/" . "sql/")
+ ("/ssd/shenfu/sql/workdir/ha3/" . "ha3/")
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/" . "agg/")
+ ("/home/jiaming.tjm/rs_mainse_offline_config/" . "schemas/")
+ ("/home/jiaming.tjm/" . "rs_mainse_offline_config/")
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/turing/" . "util/")
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/" . "turing/")
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/" . "suez/")
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/" . "suez/")
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/basic_ops/basic_ops/ops/" . "basic/")
+ ("/home/xingming.xuxm/" . "cava_mock_test/")
+ ("/home/xingming.xuxm/cava_mock_test/" . "cava/")
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/" . "mainse_excellent_search/")
+ ("/home/haiyu.hanghy/git/tmall_offline_config/" . "schemas/")
+ ("/home/haiyu.hanghy/git/tmall_online_config/" . "plugins_conf/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/app/skip_invalid/" . "docs/")
+ ("/ha3_develop/source_code/_external/home/" . "admin/")
+ ("/ha3_develop/source_code/_external/usr/local/include/ha3/" . "proto/")
+ ("/ha3_develop/source_code/gig/multi_call/" . "interface/")
+ ("/ha3_develop/source_code/gig/" . "multi_call/")
+ ("/ha3_develop/search_test/grp_index_plugin/config/config_nsg/offline/" . "clusters/")
+ ("/ha3_develop/search_test/grp_index_plugin/config/config_nsg/" . "offline/")
+ ("/ha3_develop/search_test/grp_index_plugin/config/" . "config_nsg/")
+ ("/ha3_develop/search_test/grp_index_plugin/" . "config/")
+ ("/ha3_develop/search_test/grp_compress_result/config/lz4Config_new/online/" . "simple/")
+ ("/ha3_develop/search_test/grp_compress_result/config/lz4Config_new/" . "online/")
+ ("/ha3_develop/search_test/grp_compress_result/config/single_partition_new/online/" . "simple/")
+ ("/ha3_develop/search_test/grp_compress_result/config/single_partition_new/" . "online/")
+ ("/ha3_develop/search_test/grp_compress_result/config/" . "lz4Config_new/")
+ ("/ha3_develop/search_test/grp_compress_result/" . "config/")
+ ("/ha3_develop/search_test/grp_fetch_summary/config/config_fetchSummaryCluster_new/offline/" . "schemas/")
+ ("/ha3_develop/search_test/grp_fetch_summary/config/config_fetchSummaryCluster_new/" . "offline/")
+ ("/ha3_develop/search_test/grp_fetch_summary/config/" . "config_fetchSummaryCluster_new/")
+ ("/ha3_develop/search_test/grp_fetch_summary/" . "config/")
+ ("/ha3_develop/search_test2/temp/source_code/ha3/ha3/" . "search/")
+ ("/ha3_develop/search_test2/temp/source_code/ha3/" . "ha3/")
+ ("/ha3_develop/search_test2/temp/source_code/" . "indexlib/")
+ ("/ha3_develop/search_test2/temp/" . "source_code/")
+ ("/ha3_develop/search_test2/" . "temp/")
+ ("/ha3_develop/source_code/build_service/build_service/" . "processor/")
+ ("/ha3_develop/source_code/build_service/" . "build_service/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/app/filter_summary/" . "docs/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/pluginFramework/ha3/app/fetch_summary_group_rewrite/" . "test/")
+ ("/home/haiyu.hanghy/git/hadoop_java_packager/" . "scripts/")
+ ("/ha3_develop/source_code/rs_mainse_online_search_config1/" . "pluginsConf/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/app/config_rewrite/" . "test/")
+ ("/ha3_develop/source_code/rs_mainse_online_search_config/" . "pluginsConf/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/ha3/app/" . "discount/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/ha3/" . "app/")
+ ("/ha3_develop/source_code/ha3/ha3/rank/" . "test/")
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config1/" . "pluginsConf/")
+ ("/home/haiyu.hanghy/install_ha3/localha3/template/mainse/offline_config/0/" . "schemas/")
+ ("/home/haiyu.hanghy/install_ha3/localha3/template/mainse/offline_config/" . "0/")
+ ("/home/haiyu.hanghy/install_ha3/localha3/template/mainse/" . "offline_config/")
+ ("/home/haiyu.hanghy/install_ha3/localha3/template/" . "mainse/")
+ ("/home/haiyu.hanghy/install_ha3/localha3/" . "template/")
+ ("/home/haiyu.hanghy/install_ha3/" . "localha3/")
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config1/" . "clusters/")
+ ("/ha3_develop/source_code/indexlib/indexlib/" . "config/")
+ ("/ha3_develop/source_code/indexlib/" . "indexlib/")
+ ("/ha3_develop/source_code/ha3_plugins/" . "pluginFramework/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/app/" . "field_builder/")
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/" . "app/")
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config/" . "schemas/")
+ ("/ha3_develop/testlibs/suez_testlib/" . "common/")
+ ("/ha3_develop/testlibs/" . "suez_testlib/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/pluginFramework/ha3/app/" . "fetch_summary_group_rewrite/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/pluginFramework/ha3/" . "app/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/pluginFramework/app/" . "summary_shrink/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/pluginFramework/" . "ha3/")
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/" . "zones/")
+ ("/home/haiyu.hanghy/git/ha3/" . "ha3/")
+ ("/home/haiyu.hanghy/git/build_service/build_service/" . "processor/")
+ ("/home/haiyu.hanghy/git/build_service/" . "build_service/")
+ ("/home/haiyu.hanghy/git/ha3_plugins/" . "pluginFramework/")
+ ("/home/haiyu.hanghy/" . "git/")
+ ("/home/haiyu.hanghy/localha3/template/mainse/offline_config/0/" . "mainse_algo_build/")
+ ("/home/haiyu.hanghy/localha3/template/" . "mainse/")
+ ("/home/haiyu.hanghy/git/mainse_offline_config/" . "data_tables/")
+ ("/home/haiyu.hanghy/git/" . "rs_mainse_online_search_config/")
+ ("/home/haiyu.hanghy/git/offline_build_algorithm/src/" . "public/")
+ ("/ha3_develop/search_test/grp_sorter_test/" . "config/")
+ ("/ha3_develop/search_test/" . "grp_fetch_summary/")
+ ("/home/sdd/ha3_test/search_test/temp/source_code/ha3/ha3/" . "worker/")
+ ("/home/sdd/ha3_test/search_test/temp/source_code/ha3/" . "ha3/")
+ ("/home/sdd/ha3_test/search_test/temp/source_code/suez/suez/" . "search/")
+ ("/home/sdd/ha3_test/search_test/temp/source_code/suez/" . "suez/")
+ ("/home/sdd/ha3_test/search_test/temp/source_code/" . "ha3/")
+ ("/home/sdd/ha3_test/search_test/temp/" . "source_code/")
+ ("/home/sdd/ha3_test/search_test/" . "temp/")
+ ("/home/sdd/ha3_test/" . "search_test/")
+ ("/home/sdd/ha3_test/atest/" . "conf/")
+ ("/ha3_develop/source_code/ha3/tools/" . "ha_tools/")
+ ("/ha3_develop/source_code/search_test/grp_fetch_summary/config/config_fetchSummaryCluster/" . "data_tables/")
+ ("/ha3_develop/source_code/search_test/grp_fetch_summary/config/" . "config_fetchSummaryCluster/")
+ ("/ha3_develop/source_code/search_test/grp_fetch_summary/" . "config/")
+ ("/ha3_develop/source_code/search_test/" . "grp_fetch_summary/")
+ ("/ha3_develop/search_test/temp/source_code/ha3/ha3/" . "worker/")
+ ("/ha3_develop/search_test/temp/source_code/ha3/" . "ha3/")
+ ("/ha3_develop/search_test/temp/source_code/" . "ha3/")
+ ("/ha3_develop/source_code/ha3/ha3/service/" . "test/")
+ ("/ha3_develop/source_code/ha3/ha3/worker/" . "test/")
+ ("/ha3_develop/source_code/_external/usr/local/include/sap/" . "util/")
+ ("/ha3_develop/source_code/_external/usr/local/include/" . "protocol/")
+ ("/ha3_develop/source_code/_external/usr/local/" . "include/")
+ ("/ha3_develop/source_code/_external/usr/" . "local/")
+ ("/ha3_develop/source_code/_external/" . "usr/")
+ ("/ha3_develop/source_code/http_arpc/" . "http_arpc/")
+ ("/ha3_develop/source_code/ha3/build/release64/ha3/" . "proto/")
+ ("/ha3_develop/source_code/ha3/build/release64/" . "ha3/")
+ ("/ha3_develop/source_code/ha3/build/" . "release64/")
+ ("/ha3_develop/source_code/suez/suez/" . "common/")
+ ("/ha3_develop/source_code/suez/" . "suez/")
+ ("/ha3_develop/source_code/ha3/ha3/" . "util/")
+ ("/ha3_develop/source_code/ha3/" . "ha3/")
+ ("/ha3_develop/source_code/autil/" . "autil/")
+ ("/ha3_develop/source_code/" . "ha3_plugins/")
+ ("/ha3_develop/" . "source_code/")
+ ("/home/lingsheng.wls/rs_mainse_online_search_config/zones/" . "mainse_summary/")
+ ("/home/lingsheng.wls/mainse_online_config/zones/" . "mainse_searcher_bad/")
+ ("/home/lingsheng.wls/tmall_online_config/" . "plugins_conf/")
+ ("/home/lingsheng.wls/inshop_online_config/" . "plugins_conf/")
+ ("/home/lingsheng.wls/inshop_offline_config/" . "plugins_conf/")
+ ("/home/lingsheng.wls/offline_build_algorithm/src/" . "public/")
+ ("/home/lingsheng.wls/offline_build_algorithm/" . "src/")
+ ("/home/lingsheng.wls/tmall_offline_config/clusters/" . "merge/")
+ ("/home/lingsheng.wls/tpp_summary_offline_config/" . "data_tables/")
+ ("/home/lingsheng.wls/tpp_summary_offline_config/clusters/" . "merge/")
+ ("/home/lingsheng.wls/build_service/build_service/" . "document/")
+ ("/home/lingsheng.wls/build_service/" . "build_service/")
+ ("/home/lingsheng.wls/indexlib/indexlib/" . "document/")
+ ("/home/lingsheng.wls/indexlib/" . "indexlib/")
+ ("/home/lingsheng.wls/tmall_offline_config/" . "plugins_conf/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/app/subdoc/" . "test/")
+ ("/home/lingsheng.wls/rsplug/rs_plugins/hobbitFramework/src/rs_adapter/" . "adapter/")
+ ("/home/lingsheng.wls/rsplug/rs_plugins/hobbitFramework/src/" . "rs_adapter/")
+ ("/home/lingsheng.wls/rs_mainse_offline_config/" . "schemas/")
+ ("/home/lingsheng.wls/mainse_offline_config/clusters/" . "merge/")
+ ("/home/lingsheng.wls/mainse_offline_config/" . "schemas/")
+ ("/home/lingsheng.wls/rs_mainse_online_search_config/" . "pluginsConf/")
+ ("/home/lingsheng.wls/mainse_online_config/" . "pluginsConf/")
+ ("/home/lingsheng.wls/rs_mainse_online_rank_config/mainse_taobao_up/" . "data/")
+ ("/home/lingsheng.wls/multi_call/multi_call/" . "service/")
+ ("/home/lingsheng.wls/ha3/ha3/" . "func_expression/")
+ ("/home/lingsheng.wls/ha3/" . "ha3/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/app/synonym/" . "test/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/app/discount/" . "test/")
+ ("/home/lingsheng.wls/autil/" . "autil/")
+ ("/home/lingsheng.wls/" . "mainse_online_config/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/app/field_builder/" . "docs/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/app/expire_time/" . "test/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/app/discount/" . "test/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/business/" . "test/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/app/" . "level_search/")
+ ("/home/lingsheng.wls/ha3_plugins/build/debug64/pluginFramework/ha3/app/" . "get_value/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/app/" . "discount/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/ha3/" . "adapter/")
+ ("/home/lingsheng.wls/ha3_plugins/pluginFramework/" . "app/")
+ ("/home/lingsheng.wls/ha3_plugins/" . "pluginFramework/")
+ ("/home/liukan.lk/glaucus/sdk/src/main/java/com/taobao/recommendplatform/protocol/service/" . "RtpClientImpl/")
+ ("/home/liukan.lk/ha3_suez/gperftools/" . "src/")
+ ("/home/liukan.lk/ha3_suez/ha3_plugins/pluginFramework/ha3/app/subdoc/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/gperftools/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-gperftools-2.0/src/" . "base/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-gperftools-2.0/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-google-perftools-1.9.1/src/" . "base/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-google-perftools-1.9.1/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-gperftools-2.2.1/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-google-perftools-1.8.3/src/" . "base/")
+ ("/home/liukan.lk/suezops_workplace/gperftools-google-perftools-1.8.3/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/mainse_online_config/zones/" . "mainse_searcher_bad/")
+ ("/home/liukan.lk/suezops_workplace/atest/logs/" . "2016-10-10_14:39:33/")
+ ("/home/liukan.lk/.emacs.d/elpa/" . "company-20141108.1756/")
+ ("/home/liukan.lk/.emacs.d/irony/" . "bin/")
+ ("/home/liukan.lk/.emacs.d/" . "elpa/")
+ ("/home/liukan.lk/ha3_suez/hippo/hippo/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/hippo/" . "hippo/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/ha3/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/include/google/" . "protobuf/")
+ ("/home/liukan.lk/ha3_suez/http_arpc/http_arpc/" . "test/")
+ ("/home/liukan.lk/ha3_suez/ha3/build/release64/ha3/" . "util/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/alog/src/" . "cpp/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/alog/" . "src/")
+ ("/home/liukan.lk/ha3_suez/rank_service/rank_service/" . "util/")
+ ("/home/liukan.lk/ha3_suez/rank_service/" . "rank_service/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/arpc/arpc/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/etc/" . "ha3/")
+ ("/home/liukan.lk/ha3_suez/stone/network/alog/src/" . "cpp/")
+ ("/home/liukan.lk/ha3_suez/stone/network/alog/" . "src/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/easy/src/" . "memory/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/autil/" . "mem_pool/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/erpc/arpc/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/consensus/" . "raft/")
+ ("/home/" . "haiyu.hanghy/")
+ ("/home/liukan.lk/ha3_suez/diamond-client4cpp/src/" . "client/")
+ ("/home/liukan.lk/ha3_suez/diamond-client4cpp/" . "project/")
+ ("/home/liukan.lk/ha3_suez/easy/include/" . "easy/")
+ ("/home/liukan.lk/ha3_suez/multi_call/multi_call/util/" . "test/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/multi_call/" . "service/")
+ ("/home/liukan.lk/ha3_suez/search_test/temp/source_code/ha3/ha3/" . "service/")
+ ("/home/liukan.lk/ha3_suez/search_test/temp/source_code/ha3/" . "ha3/")
+ ("/home/liukan.lk/ha3_suez/search_test/temp/source_code/" . "ha3/")
+ ("/home/liukan.lk/ha3_suez/erpc/include/" . "arpc/")
+ ("/home/liukan.lk/high_avail/src/common/" . "db_cache/")
+ ("/home/liukan.lk/high_avail/src/" . "common/")
+ ("/home/liukan.lk/high_avail/" . "src/")
+ ("/home/liukan.lk/ha3_suez/erpc/arpc/proto/" . "test/")
+ ("/home/liukan.lk/ha3_suez/erpc/arpc/" . "test/")
+ ("/home/liukan.lk/ha3_suez/erpc/examples/include/" . "diting/")
+ ("/home/liukan.lk/ha3_suez/erpc/examples/" . "include/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/arpc/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/suez/" . "worker/")
+ ("/home/liukan.lk/ha3_suez/stone/" . "network/")
+ ("/home/liukan.lk/ha3_suez/easy/src/packet/" . "http/")
+ ("/home/liukan.lk/ha3_suez/easy/src/" . "util/")
+ ("/home/liukan.lk/ha3_suez/easy/" . "src/")
+ ("/home/liukan.lk/ha3_suez/erpc/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/sap/sap/application/server/" . "dynamic_link/")
+ ("/home/liukan.lk/ha3_suez/sap/sap/application/" . "server/")
+ ("/home/liukan.lk/ha3_suez/sap/sap/" . "application/")
+ ("/home/liukan.lk/ha3_suez/sap/" . "sap/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/fslib/" . "fs/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/anet/" . "anet/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/arpc/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/easy/" . "src/")
+ ("/home/liukan.lk/ha3_suez/search_test/temp/" . "config_template/")
+ ("/home/liukan.lk/ha3_suez/suez_testlib/" . "suez/")
+ ("/home/liukan.lk/ha3_suez/search_test/" . "grp_scorer_filter/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/network/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/stone/" . "network/")
+ ("/home/liukan.lk/ha3_suez/_external/var/cache/" . "abxp/")
+ ("/home/liukan.lk/ha3_suez/_external/var/" . "cache/")
+ ("/home/liukan.lk/ha3_suez/stone/network/erpc/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/stone/network/arpc/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/stone/network/anet/" . "anet/")
+ ("/home/liukan.lk/ha3_suez/stone/network/" . "anet/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/erpc/" . "arpc/")
+ ("/home/liukan.lk/ha3_suez/alicpp/common/" . "easy/")
+ ("/home/liukan.lk/ha3_suez/alicpp/" . "common/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/data/" . "sut_simple_table/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/mainse/usr/local/conf/ha/" . "data_tables/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/normal/usr/local/conf/ha/" . "data_tables/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/sync_build/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/sync_build/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/sync_dump/test/" . "test_configs/")
+ ("/home/liukan.lk/suezops_workplace/workdir/inshop_searcher/generation_0/partition_0_65535/" . "segment_2/")
+ ("/home/liukan.lk/suezops_workplace/workdir/inshop_searcher/generation_0/" . "partition_0_65535/")
+ ("/home/liukan.lk/suezops_workplace/workdir/inshop_searcher/" . "generation_0/")
+ ("/home/liukan.lk/suezops_workplace/workdir/" . "inshop_searcher/")
+ ("/home/liukan.lk/suezops_workplace/0/" . "clusters/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/hippo/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/include/" . "ha3/")
+ ("/home/liukan.lk/ha3_suez/build_service/build_service/worker/" . "test/")
+ ("/home/liukan.lk/ha3_suez/build_service/build_service/admin/" . "test/")
+ ("/home/liukan.lk/ha3_suez/worker_framework/src/" . "worker_base/")
+ ("/home/liukan.lk/ha3_suez/bs_func_test/temp/" . "config_template/")
+ ("/home/liukan.lk/ha3_suez/bs_testlib/" . "common/")
+ ("/home/liukan.lk/ha3_suez/bs_func_test/" . "prj_conf/")
+ ("/home/liukan.lk/ha3_suez/atest/" . "conf/")
+ ("/home/liukan.lk/ha3_suez/indexlib/indexlib/common/" . "file_system/")
+ ("/home/liukan.lk/suezops_workplace/mainse_online_config/" . "zones/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/usr/local/conf/ha/clusters/" . "merge/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/usr/local/conf/ha/" . "clusters/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/usr/" . "local/")
+ ("/home/liukan.lk/ha3_suez/carbon/src/" . "master/")
+ ("/home/liukan.lk/suezops_workplace/inshop_online_config/zones/" . "inshop_searcher/")
+ ("/home/liukan.lk/suezops_workplace/inshop_online_config/" . "zones/")
+ ("/home/liukan.lk/suezops_workplace/tmall_online_config/zones/" . "tmall_searcher_book/")
+ ("/home/liukan.lk/suezops_workplace/tmall_online_config/" . "zones/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/clusters/" . "merge/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_offline_config/" . "pluginsConf/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_online_config/zones/" . "mainse_tpp_summary/")
+ ("/home/liukan.lk/suezops_workplace/tpp_summary_online_config/" . "pluginsConf/")
+ ("/home/liukan.lk/suezops_workplace/mainse/ha/zones/" . "mainse_excellent/")
+ ("/home/liukan.lk/suezops_workplace/mainse/ha/" . "zones/")
+ ("/home/liukan.lk/suezops_workplace/mainse/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/inshop_offline_config/" . "data_tables/")
+ ("/home/liukan.lk/suezops_workplace/tmall_offline_config/clusters/" . "merge/")
+ ("/home/liukan.lk/suezops_workplace/tmall_offline_config/" . "schemas/")
+ ("/home/liukan.lk/suezops_workplace/mainse_offline_config/clusters/" . "merge/")
+ ("/home/liukan.lk/suezops_workplace/mainse_offline_config/" . "clusters/")
+ ("/home/liukan.lk/ha3_suez/indexlib/indexlib/index/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_qa/web/" . "static/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_qa/" . "web/")
+ ("/home/liukan.lk/ha3_suez/swift/swift/" . "client/")
+ ("/home/liukan.lk/ha3_suez/swift/" . "swift/")
+ ("/home/liukan.lk/ha3_suez/worker_framework/include/" . "worker_framework/")
+ ("/home/liukan.lk/ha3_suez/worker_framework/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/web/static/" . "js/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/common/test/zookeeper/var/data/" . "any/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/common/test/zookeeper/var/" . "log/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/common/test/zookeeper/" . "var/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/sync_common/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/include/" . "python2.7/")
+ ("/home/liukan.lk/cm2web/app/" . "app/")
+ ("/home/liukan.lk/ha3_suez/_external/include/" . "libhashkit/")
+ ("/home/liukan.lk/ha3_suez/kv_client/kv_client/config/" . "test/")
+ ("/home/liukan.lk/ha3_suez/kv_client/kv_client/memcached_client/" . "test/")
+ ("/home/liukan.lk/ha3_suez/kv_client/_external/" . "lib/")
+ ("/home/liukan.lk/ha3_suez/kv_client/kv_client/client_api/" . "test/")
+ ("/home/liukan.lk/ha3_suez/autil/autil/" . "test/")
+ ("/home/liukan.lk/ha3_suez/autil/" . "autil/")
+ ("/home/liukan.lk/ha3_suez/multi_call/multi_call/" . "service/")
+ ("/home/liukan.lk/ha3_suez/multi_call/" . "multi_call/")
+ ("/home/liukan.lk/ha3_suez/kv_client/kv_client/" . "config/")
+ ("/home/liukan.lk/ha3_suez/kv_client/" . "kv_client/")
+ ("/home/liukan.lk/ha3_suez/ha3_plugins/pluginFramework/ha3/app/" . "subdoc/")
+ ("/home/liukan.lk/ha3_suez/ha3_plugins/pluginFramework/ha3/" . "app/")
+ ("/home/liukan.lk/ha3_suez/ha3_plugins/pluginFramework/" . "util/")
+ ("/home/liukan.lk/ha3_suez/ha3_plugins/" . "pluginFramework/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/web/static/dist/" . "css/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/common/test/" . "zookeeper/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/normal/usr/local/conf/ha/" . "data_tables/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/normal/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/normal/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/normal/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/normal/" . "usr/")
+ ("/home/liukan.lk/ha3_suez/carbon/carbon/" . "proto/")
+ ("/home/liukan.lk/ha3_suez/carbon/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/local/conf/ha/zones/online_group/" . "cluster1/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/local/conf/ha/zones/" . "cluster1/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/local/conf/ha/" . "zones/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_ha3_biz/" . "usr/")
+ ("/home/liukan.lk/suezops_workplace/Python-2.7.12/" . "Misc/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_table/" . "normal/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/normal/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/normal/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/normal/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/normal/" . "usr/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_rtp_biz/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_rtp_biz/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_rtp_biz/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/simple_rtp_biz/" . "usr/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/share/doc/" . "python27_flask-2.7.9/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/share/" . "doc/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/local/share/man/" . "man1/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/local/share/" . "man/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/local/" . "share/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/python/" . "share/")
+ ("/home/liukan.lk/ha3_suez/indexlib/indexlib/" . "index/")
+ ("/home/liukan.lk/ha3_suez/indexlib/" . "indexlib/")
+ ("/home/liukan.lk/ha3_suez/build_service/tools/" . "bin/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/lib/python/site-packages/" . "bs_tools/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/lib/python/" . "site-packages/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/lib/" . "python/")
+ ("/home/liukan.lk/ha3_suez/build_service/build_service/tools/" . "admin_starter/")
+ ("/home/liukan.lk/ha3_suez/build_service/" . "build_service/")
+ ("/home/liukan.lk/ha3_suez/build_service/build/release64/build_service/" . "reader/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/include/" . "google/")
+ ("/usr/include/google/" . "protobuf/")
+ ("/usr/local/include/" . "google/")
+ ("/usr/local/" . "lib/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/local/" . "include/")
+ ("/home/liukan.lk/ha3_suez/_external/usr/" . "local/")
+ ("/home/liukan.lk/ha3_suez/_external/" . "usr/")
+ ("/home/liukan.lk/ha3_suez/build_service/build_service/reader/" . "test/")
+ ("/home/liukan.lk/ha3_suez/suez/suez/" . "table/")
+ ("/home/liukan.lk/ha3_suez/suez/" . "suez/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/sync_dump/" . "test/")
+ ("/home/liukan.lk/ha3_suez/build_service/build_service/" . "processor/")
+ ("/usr/include/c++/4.9.2/" . "bits/")
+ ("/usr/include/c++/" . "4.8.2/")
+ ("/usr/include/" . "linux/")
+ ("/usr/" . "local/")
+ ("/" . "ha3_develop/")
+ ("/home/liukan.lk/ha3_suez/ha3/ha3/" . "common/")
+ ("/home/liukan.lk/ha3_suez/ha3/" . "ha3/")
+ ("/home/liukan.lk/ha3_suez/http_arpc/" . "http_arpc/")
+ ("/home/liukan.lk/ha3_suez/" . "ha3/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/share/man/" . "man1/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/share/" . "man/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/pyringe/" . "pyringe/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/sync_online/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/web/" . "static/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/common/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/sync_dump/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/sync_online/" . "test/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/common/" . "test/")
+ ("/home/liukan.lk/cpp/" . "src/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/mainse/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/mainse/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/mainse/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/mainse/" . "usr/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/testSimpleProcess/" . "mainse/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/sut_simple_process/" . "testSimpleProcess/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/config/" . "sut_simple_table/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/grp_simple_process/" . "config/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/lib/python2.7/site-packages/" . "mongomock/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/lib/python2.7/" . "site-packages/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/lib/" . "python2.7/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/local/" . "lib/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/python/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/suez_ops/" . "web/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/source_code/" . "suez_ops/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/temp/" . "source_code/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_testlib/" . "common/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops_test/" . "grp_simple_process/")
+ ("/home/liukan.lk/suezops_workplace/atest/" . "logs/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/usr/local/conf/ha/" . "data_tables/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/usr/local/conf/" . "ha/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/usr/local/" . "conf/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/usr/" . "local/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/web/static/" . "dist/")
+ ("/home/liukan.lk/suezops_workplace/" . "tmall_online_config/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/web/" . "static/")
+ ("/home/liukan.lk/suezops_workplace/suez_ops/" . "conf/")
+ ("/home/liukan.lk/" . "ha3_suez/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/ssd/shenfu/rs_mainse_offline_config/schemas/"
+ "/ssd/shenfu/rs_mainse_online_search_config/cava/scorer/"
+ "/ssd/shenfu/cava_mock_test/mainse/code/scorer/"
+ "/ssd/shenfu/rs_mainse_online_search_config/pluginsConf/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_excellent_search/"
+ "/ssd/shenfu/"
+ "/ssd/shenfu/usr/local/conf/ha/mainse_algo_build/"
+ "/ssd/shenfu/rs_mainse_offline_config/clusters/"
+ "/ssd/shenfu/rs_mainse_offline_config/pluginsConf/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_coupon_search/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_inshop_search/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_searcher_bad_search/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_searcher_search/"
+ "/ssd/shenfu/rs_mainse_offline_config/clusters/merge/"
+ "/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_summary/"
+ "/ssd/shenfu/local_search/workdir/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/agg/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/turing/qrs/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/scan/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/union/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/project/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/exchange/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/sort/"
+ "/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/sink/"
+ "/home/jiaming.tjm/"
+ "/home/jiaming.tjm/rs_mainse_offline_config/schemas/"
+ "/home/jiaming.tjm/shicheng/"
+ "/home/jiaming.tjm/suez_ops/common/"
+ "/home/jiaming.tjm/tmp/"
+ "/home/xingming.xuxm/turing2/basic_ops_compile/suez/"
+ "/home/xingming.xuxm/tmp_test/"
+ "/home/xingming.xuxm/"
+ "/home/xingming.xuxm/cava_mock_test/cava/"
+ "/home/xingming.xuxm/cava_mock_test/scorer/"
+ "/home/xingming.xuxm/cava_mock_test/test/"
+ "/home/haiyu.hanghy/git/rs_mainse_offline_config/schemas/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/mainse_excellent_search/"
+ "/home/haiyu.hanghy/git/tmall_offline_config/schemas/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config1/pluginsConf/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config1/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config/pluginsConf/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config/"
+ "/home/haiyu.hanghy/git/rs_mainse_offline_config/"
+ "/home/haiyu.hanghy/git/rs_mainse_offline_config/clusters/"
+ "/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/mainse_searcher_search/"
+ "/home/haiyu.hanghy/git/tmall_online_config/plugins_conf/"
+ "/home/haiyu.hanghy/git/rs_mainse_offline_config1/"
+ "/home/haiyu.hanghy/git/rs_mainse_offline_config1/clusters/"
+ "/ha3_develop/source_code/ha3_plugins/pluginFramework/app/field_builder/"
+ "/ha3_develop/source_code/ha3_plugins/pluginFramework/app/skip_invalid/docs/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ "mainse_excellent_search_schema.json"
+ "KdI2Iscorer.cava"
+ "mainse_summary_schema.json"
+ "mainse_searcher_search_schema.json"
+ "SearcherQtScorer.cava"
+ "one_function.json"
+ "default_biz.json"
+ "json_validator.py"
+ "one_build_algo_searcher.json"
+ "mainse_excellent_search_cluster.json"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/ssd/shenfu/rs_mainse_offline_config/schemas/" (23815 345 656156 472000) "../" "mainse_searcher_bad_search_schema.json" "mainse_excellent_search_schema.json" "mainse_inshop_search_schema.json" "./" "mainse_coupon_search_schema.json" "mainse_summary_schema.json" "mainse_searcher_search_schema.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/cava/scorer/" (23811 26336 727454 867000) "SearcherSecondBaseScorer.cava" "SampleScorer.cava" "../" "KdCXRscorerOne.cava" "SearcherSeventhScorer.cava" "SearcherLtrScorer.cava" "SearcherSixthScorer.cava" "SearcherEighthScorer.cava" "SearcherFourthScorer.cava" "SearcherStackCxrScorer.cava" "KdI2Iscorer.cava" "SearcherThirdScorer.cava" "SearcherHashTwo.cava" "SearcherCxrScorer.cava" "SearcherBaseScorer.cava" "ScorerAudition.cava" "SearcherBranchOneScorer.cava" "./" "SearcherQtScorer.cava" "SearcherFifthScorer.cava" "SearcherHxOne.cava" "SearcherHashOne.cava" "KdCXRscorerTwo.cava" "SearcherEighthBaseScorer.cava" "SearcherFirstScorer.cava" "SearcherCxrLiteScorer.cava" "SearcherCorrScorer.cava" "SearcherSecondScorer.cava" "SearcherSeventhBaseScorer.cava" "QueryLabelScorer.cava")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/" (23811 26314 190036 945000) "../" "hobbit.json" "InshopSearchOptimizeConfig.json" "hobbit_inshop/" "readme" "qrs.json" "LevelSearchRules.json" "ha3_version.json" "plugins/" ".git/" "./" "cava/" "hobbit/" "SearchOptimizeConfig.json" "hobbit_inshop.json" "zones/" "pluginsConf/")
+
+ ("/ssd/shenfu/cava_mock_test/mainse/code/scorer/" (23811 18127 979376 392000) "SearcherSecondBaseScorer.cava" "SampleScorer.cava" "../" "KdCXRscorerOne.cava" "SearcherSeventhScorer.cava" ".SearcherCxrLiteScorer.cava.swp" "SearcherLtrScorer.cava" "SearcherEighthScorer.cava" "SearcherFourthScorer.cava" "SearcherStackCxrScorer.cava" "KdI2Iscorer.cava" "xx.cava" "SearcherThirdScorer.cava" "SearcherHashTwo.cava" "SearcherCxrScorer.cava" "SearcherBaseScorer.cava" "SearcherBranchOneScorer.cava" "./" "SearcherQtScorer.cava" "SearcherHxOne.cava" "SearcherHashOne.cava" "KdCXRscorerTwo.cava" "SearcherEighthBaseScorer.cava" "SearcherCxrLiteScorer.cava" "SearcherCorrScorer.cava" "SearcherSecondScorer.cava" "SearcherSeventhBaseScorer.cava" "QueryLabelScorer.cava")
+
+ ("/ssd/shenfu/" (23809 45309 627043 180000) "370/" "../" "rs_mainse_offline_config/" "createPrivateContainerMount.sh" "usr/" "mainse_algo_build_1559031165.tar" "c" "grp_plugin_test/" "b1" "mainse_algo_build_1560165085.tar" "tf_base/" "rs_mainse_online_search_config/" "a1" "local_search/" "b" "./" "mainse_algo_build_1560221058.tar" "353-sql/" "c1" "sea_auction/" "json_validator.py" "mainse_algo_build_1554722871.tar" "a" "cava_mock_test/" "351-rc2/")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/pluginsConf/" (23809 60732 260992 900000) "../" "one_function.json" "one_summary.json" "one_function_bundle.json" "./" "macroReplace.json" "one_qrs.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/plugins/" (23808 30185 800498 399000) "../" "libHobbit.so" "libPluginOnline.so" "./" "libHobbitSorter.so")
+
+ ("/ssd/shenfu/cava_mock_test/mainse/code/" (23659 43986 266599 687000) "../" "./" "scorer/")
+
+ ("/ssd/shenfu/cava_mock_test/mainse/" (23659 43986 267599 706000) "code/" "../" "test/" "./")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_excellent_search/" (23808 26554 546940 250000) "../" "./" "default_biz.json")
+
+ ("/ssd/shenfu/usr/local/conf/ha/mainse_algo_build/" (23806 11237 394902 28000) "../" "one_build_algo_summary.json" "one_build_algo_searcher.json~" "libCommonMerge.so" "data/" "one_build_algo_searcher.json" "./")
+
+ ("/ssd/shenfu/usr/" (23722 13455 0 0) "../" "./" "local/")
+
+ ("/ssd/shenfu/usr/local/" (23722 13455 0 0) "../" "conf/" "./")
+
+ ("/ssd/shenfu/usr/local/conf/" (23722 13455 0 0) "../" "ha/" "./")
+
+ ("/ssd/shenfu/usr/local/conf/ha/" (23722 13465 0 0) "../" "mainse_algo_build/" "./")
+
+ ("/ssd/shenfu/rs_mainse_offline_config/pluginsConf/" (23763 41975 884921 255000) "../" "one_build_summary.json" "flume_config.json" "inshop_build_searcher.json" "./" "one_build_searcher.json" "renqun_label.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_coupon_search/" (23783 25700 164953 298000) "../" "./" "default_biz.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_inshop_search/" (23783 25700 164953 298000) "../" "./" "default_biz.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_searcher_bad_search/" (23783 25700 164953 298000) "../" "./" "default_biz.json")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_searcher_search/" (23783 25700 165953 317000) "../" "./" "default_biz.json")
+
+ ("/ssd/shenfu/cava_mock_test/" (23770 22704 495454 0) "../" "README.md" "runTestCase.sh" "paimai/" "runCompileCode.sh" "runCodeFormatter.sh" "mainse/" "testApp/" ".git/" ".gitignore" "./" "tools/" "cava/" "initApp.sh")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/mainse_searcher_search/" (23770 45378 298765 376000) "./" "../" "default_biz.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config/clusters/" (23777 29257 45229 545000) "mainse_searcher_search_cluster.json" "mainse_excellent_search_cluster.json" "./" "../" "merge/" "mainse_inshop_search_cluster.json" "mainse_searcher_bad_search_cluster.json" "mainse_coupon_search_cluster.json" "mainse_summary_extra_cluster.json" "mainse_summary_cluster.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config/" (23770 57357 611982 314000) "plugins/" "filter_nids" "build_app.json" "./" "data_tables/" "pluginsConf/" "../" "postcode.json" "schemas/" "AliTokenizer.conf" "patch" "clusters/" "combinetag.txt" "c2c_same_query.txt.utf_8" ".git/" "download_schema.sh" "summary_shrink.dict" "analyzer.json" "nid_filters" "provcity.txt")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/" (23770 45171 204960 229000) "plugins/" "readme" "cava/" "./" "pluginsConf/" "../" "hobbit_inshop.json" "hobbit/" "patch" "zones/" "SearchOptimizeConfig.json" ".git/" "qrs.json" "hobbit.json" "hobbit_inshop/" "InshopSearchOptimizeConfig.json" "LevelSearchRules.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/pluginsConf/" (23773 19412 897234 555000) "./" "one_qrs.json" "../" "one_function_bundle.json" "one_summary.json" "macroReplace.json" "one_function.json")
+
+ ("/home/haiyu.hanghy/git/tmall_offline_config/schemas/" (23761 7348 270086 571000) "tmall_searcher_rank_schema.json" "./" "tmall_summary_schema.json" "../" "tmall_searcher_schema.json" "tmall_searcher_book_schema.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config/schemas/" (23778 4007 394925 177000) "mainse_coupon_search_schema.json" "mainse_inshop_search_schema.json" "mainse_summary_schema.json" "./" "../" "mainse_excellent_search_schema.json" "mainse_searcher_bad_search_schema.json" "#mainse_summary_schema.json#" "mainse_searcher_search_schema.json")
+
+ ("/home/jiaming.tjm/" (23781 15077 834814 596000) ".bash_logout" "rpmbuild/" "for_shenfu/" ".docker/" ".pki/" "./" ".tisplus/" ".gitconfig" ".screenrc" ".bash_history" "hobbit_apps/" "../" ".cache/" "ha3_plugins/" ".bashrc" ".vimrc" "turing_plugins/" ".emacs" ".vim/" ".bash_profile" "hobbit_algo/" "logs/" ".osscredentials" ".viminfo" ".ssh/" ".m2/" ".emacs.d/" ".tmux.conf" "xxx/" ".gnupg/" ".ido.last" "unicorn/" ".subversion/")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/mainse_summary/" (23778 30494 519847 926000) "extra_summary.pbtxt" "../" "extra_summary.def" "./" "default_biz.json")
+
+ ("/ssd/shenfu/rs_mainse_offline_config/clusters/" (23763 41975 161907 546000) "../" "mainse_summary_extra_cluster.json" "mainse_searcher_search_cluster.json" "mainse_excellent_search_cluster.json" "mainse_searcher_bad_search_cluster.json" "mainse_coupon_search_cluster.json" "./" "merge/" "mainse_summary_cluster.json" "mainse_inshop_search_cluster.json")
+
+ ("/ssd/shenfu/rs_mainse_offline_config/clusters/merge/" (23734 64210 305287 989000) "../" "good_full.json" "good_inc.json" "coupon_full.json" "bad_full.json" "summary_full.json" "./" "bad_inc.json" "coupon_inc.json" "excellent_inc.json" "excellent_full.json" "summary_inc.json")
+
+ ("/ssd/" (23687 5106 529669 47000) "../" "sigma_data/" "1/" "yijie/" "xieqing.tyg/" "aquota.group" "shenfu/" "./" "lost+found/" "zookeeper/" "yijie_abxp/" "linson/")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/zones/" (23659 43467 220142 563000) "mainse_coupon_search/" "../" "mainse_summary/" "mainse_searcher_search/" "./" "mainse_inshop_search/" "mainse_excellent_search/" "mainse_searcher_bad_search/")
+
+ ("/ssd/shenfu/rs_mainse_online_search_config/cava/" (23659 43464 874099 953000) "../" "./" "scorer/")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config1/clusters/" (23707 40064 792346 837000) "mainse_searcher_search_cluster.json" "mainse_excellent_search_cluster.json" "./" "../" "merge/" "mainse_inshop_search_cluster.json" "mainse_searcher_bad_search_cluster.json" "mainse_coupon_search_cluster.json" "mainse_summary_extra_cluster.json" "mainse_summary_cluster.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config1/" (23707 40064 792346 837000) "plugins/" "build_app.json" "./" "data_tables/" "pluginsConf/" "../" "postcode.json" "schemas/" "AliTokenizer.conf" "clusters/" "combinetag.txt" "c2c_same_query.txt.utf_8" ".git/" "download_schema.sh" "summary_shrink.dict" "analyzer.json" "provcity.txt")
+
+ ("/home/haiyu.hanghy/git/tmall_online_config/plugins_conf/" (23695 4614 665602 447000) "./" "one_qrs.json" "../" "macroReplace.json" "subdoc_summary.json" "functions.json" "summary.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/mainse_excellent_search/" (23663 25444 234145 982000) "./" "../" "default_biz.json")
+
+ ("/ssd/shenfu/local_search/workdir/" (23696 47996 813632 434000) "../" ".subversion/" "stopContainer.sh" "ha3/" ".emacs.d/" "lisp.tar" ".cache/" ".gnupg/" "sshme" ".gdbinit" ".vim/" ".debug/" ".group" "after_start.sh" ".local/" "./" "navi/" ".emacs" "logs/" ".gitconfig" ".viminfo" ".bash_history" "a" ".passwd" ".ssh/")
+
+ ("/ssd/shenfu/sea_auction/" (23700 32563 632365 777000) "../" "config/" "index/" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/sink/" (23680 36477 764646 560000) "../" "SinkKernel.h" "SinkKernel.cpp" "SConscript" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/sort/" (23680 36477 764646 560000) "../" "test/" "SortKernel.cpp" "SConscript" "./" "SortKernel.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/exchange/" (23680 36477 763646 541000) "../" "test/" "SConscript" "./" "Ha3QrsSqlRequestGenerator.cpp" "ExchangeKernel.h" "ExchangeKernel.cpp" "Ha3QrsSqlRequestGenerator.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/union/" (23680 36477 765646 579000) "../" "UnionKernel.cpp" "UnionKernel.h" "SConscript" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/scan/" (23680 36477 764646 560000) "../" "ScanKernel.h" "ScanConditionParser.h" "ScanCondition.h" "QueryExecutorExpressionWrapper.h" "Ha3ScanIteratorCreator.cpp" "ScanConditionParser.cpp" "Ha3ScanIterator.h" "RangeQueryExecutor.cpp" "Ha3ScanIterator.cpp" "ScanCondition.cpp" "ScanKernel.cpp" "QueryExecutorExpressionWrapper.cpp" "Ha3ScanConditionVisitor.cpp" "Ha3ScanIteratorCreator.h" "test/" "ScanCommon.h" "Ha3ScanConditionVisitor.h" "SConscript" "./" "ConditionVisitor.h" "RangeQueryExecutor.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/turing/qrs/" (23680 36477 767646 616000) "../" "QrsServiceSnapshot.h" "QrsRunGraphContext.cpp" "QrsServiceCreator.cpp" "QrsRunGraphContext.h" "QrsServiceSnapshot.cpp" "test/" "QrsSqlBiz.cpp" "QrsServiceImpl.cpp" "QrsServiceImpl.h" "SConscript" "./" "Ha3QrsRequestGenerator.h" "Ha3QrsRequestGenerator.cpp" "QrsBiz.h" "QrsBiz.cpp" "QrsSqlBiz.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/agg/" (23680 36477 761646 504000) "../" "Aggregator.h" "SumAggFunc.h" "AggFuncDesc.h" "MinAggFunc.cpp" "AvgAggFunc.h" "MaxAggFunc.cpp" "AggFuncCreator.h" "MinAggFunc.h" "CountAggFunc.h" "test/" "AggKernel.h" "IdentityAggFunc.h" "AggCommon.h" "AvgAggFunc.cpp" "SConscript" "AggKernel.cpp" "SumAggFunc.cpp" "./" "AggFunc.h" "MaxAggFunc.h" "Aggregator.cpp" "IdentityAggFunc.cpp" "CountAggFunc.cpp" "Accumulator.h")
+
+ ("/home/" (23677 36265 328433 879000) "dongdong.shan/" "bieli.lt/" "admin/" "xiaocheng.zxc/" "zhaogui.xzg/" "qingyu.sxc/" "lingyu/" "hongmeng.DEL/" "dezhi.wangdezhi.DEL/" "ye.chai.DEL/" "shuiwang.gsw/" "zhilong.caizl/" "weichao.cwc.DEL/" "qingran.yz/" "doranbin.zhu/" "jinqiang.kjq.DEL/" "jinsong.yjs.DEL/" "peng.z.DEL/" "mingzhi.wj/" "jenson/" "mantang.yang.DEL/" "lianjiang.yulj.DEL/" "ningzhuo.xh.DEL/" "fanye.DEL/" "lantao/" "yunshu.xw.DEL/" "chaoxiong.lcx.DEL/" "huocha.csq.DEL/" "lingsheng.wls.DEL/" "ahao.mah.DEL/" "hwnoc/" "yixuan.ly/" "haohao.hhh.DEL/" "jerry.zxt/" "yueyang.hyy.DEL/" "minghao.xmh.DEL/" "wanghua.wh.DEL/" "shichang.sc.DEL/" "aquota.group" "linxuan.DEL/" "huitian.tang/" "yang.gu/" "yiyan.jyj/" "jianyi.wjy/" "gengwei.gw.DEL/" "denial.lbb.DEL/" "hongbo.weihb.DEL/" "xiayou.zk.DEL/" "xiaoyong.liu.DEL/" "a/" "t4/" "shichang.hsc/" "xiaoluo.hc/" "lei.xu.DEL/" "shenling.yyb.DEL/" "guiche.zj/" "lijun.slj.DEL/" "xiongyi.xy.DEL/" "dingjian.qk.DEL/" "weiyi.lwy/" "happy.lij.DEL/" "sdd/" "ken.wd.DEL/" "pengyu.zhaopy/" "zq103303/" "chenjian.chj.DEL/" "hanlong.ly.DEL/" "zhenhua.wu.DEL/" "guangran.jianggr/" "guangfan.qu/" "haochuan.shc.DEL/" "xinjing.wj/" "hantang.cj/" "wenwei.tww.DEL/" "liukan.lk/" "huangzheng.hz.DEL/" "zhengning.zn.DEL/" "hanyao.hy/" "caikang.ck/" "liuxi.rf.DEL/" "zhengyang.zy.DEL/" "hongqing.hu.DEL/" "xsank.mz.DEL/" "frank.hx.DEL/" "cjxrobot/" "liuyongtao.lyt/" "agent/" "postgres/" "zhongyou.dlx.DEL/" "zhenzhou.z.DEL/" "xiangle.xl/" "guicheng.cgc.DEL/" "xingming.xuxm/" "takong.DEL/" "randeng.DEL/" "zyh.zyh.DEL/" "raymond.sunym/" "shiwei.shiw/" "yixiao.wxw.DEL/" "lingzun.cyb.DEL/" "wanxi.dengwx.DEL/" "xijie.xuxj.DEL/" "jinhang.jh.DEL/" "kongshi.yks/" "jiayu/" "jiaming.tjm/" "vagetabler.lsh2018-08-06/" "yunji.qw/" "xianpeng.lxp.DEL/" "haiyu.hanghy/" "yanan.yn/" "xinnan.lxn.DEL/" "yuling.yl/" "chekong.ygm/" "shaozhi.liu/" "ziyu.yl.DEL/" "leilei.lin2016-09-29/" "mingjiang.jiangmj.DEL/" "staragent/" "zhongmou.llp.DEL/" "rufei.crf.DEL/" "miller.ljy.DEL/" "yuanhui.myh.DEL/" "yongxing.jh/" "shili.sl.DEL/" "yaowei.cyw.DEL/" "wanglili.wl/" "boyi.wb.DEL/" "jian.song.DEL/" "luoli.hn/" "zongyuan.wuzy/" "patrick.lcj.DEL2019-02-2300:01:02/" "zyh.zyh2018-04-21/" "hippo/" "xide.ql/" "yijie.zhang/" "guangwang.ligw.DEL/" "anwei.aw.DEL/" "qingming.lxj/" "yx80294/" "chris.zn.DEL/" "vagetabler.lsh/" "jingyi.mjy.DEL/" "junxing.wsl.DEL/" "yueyangh/" "jiangcai.zjc.DEL/" "chaoxiang.lcx/" "wuxia.sr/" "guying.DEL/" "xu.zhao.DEL/" "ganbin.zgb/" "hongju.xhj/" "yida.ywq/" "docker/" "weijun.ni/" "hadoop/" "tops/" "yichen.lyh.DEL/" "shaofeng.jsf/" "xuedi.stt.DEL/" "yujing.zc.DEL/" "luren.ygd/" "xieqing.tyg/" "chenggang.qcg2018-01-26/" "qiyan.zm.DEL/" "yuanhan.DEL/" "wls/" "xiongwei.jiang.DEL/" "guodong.wzh.DEL/" "yangyi.czh.DEL/" "alex.sh/" "ziwen.jzw/" "logs/" "shari.zhaol.DEL/" "yupeng.chenyp.DEL/" "saijin.zsj/" "chenggang.qcg.DEL/" "lingjun.zlj.DEL/" "zj125135/" "qiang.zhouq.DEL/" "wangdong.wd.DEL/" "hongbin.zhouhb/" "liang.yel.DEL/" "zilong.xzl.DEL/" "qianlong.ql.DEL/" "chundu.zzh/" "jiaxiong.xu/" "qiulin.nql.DEL/" "yanjun.lyj.DEL/" "lanyao.xj.DEL/" "xingwang.liuxw/" "biandi.bd.DEL/" "jingyi.mjy2018-01-26/" "ljw2083.DEL/" "zhouhb/" "timetunnel/" "qingming.lxj2017-12-28/" "chengdu.lbx.DEL/" "wanqiang.mwq.DEL/" "hanjie.hj/" "jinglei.syh.DEL/" "xiubin.wxb/" "arthur.xw.DEL/" "zuwen.fzw/" "zherui.yzr.DEL/" "xiping.lx.DEL/" "liangtian.qlt.DEL/" "guren.xf.DEL/" "jackson.zhouq.DEL/" "home/" "yingsheng.zjs.DEL/" "cici.cs.DEL/" "taiyun.zj/" "leilei.lin.DEL/" "fuxiang.fx/" "ads/" "yucheng.yc/" "wujiawei.DEL/" "gongda.cx.DEL/" "yuhan.wangyh/" "spark.sy.DEL/" "mogu.lwp.DEL/" "qingling.wj.DEL/" "yangxi.yx.DEL/" "youben.yyb.DEL/" "yuxiong.wangyx.DEL/" "kangrui.ckr/" "hadoop.devel/" "chenyi.zy.DEL/" "dongbin.db/" "xuanzhe.lty/" "shenmin.sm/" "mingzhi.wj2018-10-19/" "fangxiao.cfx/" "qicheng.lqc.DEL/" "jingsong.yjs/" "david.czh/" "yewang/" "ruohan.chen2016-09-25/" "tao.lant/" "david.cz/" "tonglu.zhb.DEL/" "richard.sy/" "audit/" "lingyu.lj/" "zhengbo.wzb/" "pengliang.pl.DEL/" "shuiwang.gsw2019-01-18/" "zhangyupeng.zyp.DEL/" "hadoop.tar" "yuanliang.wyl.DEL/" "peter.pt.DEL/" "../" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/" (23662 27690 30801 173000) "../" "sink/" "scan/" "sort/" "util/" "test/" "project/" "OpConstructContext.cpp" "SConscript" "./" "exchange/" "OpBase.h" "OpRunContext.h" "agg/" "OpConstructContext.h" "union/")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/service/" (23662 27993 342478 770000) "../" "RpcContextUtil.h" "ThreadPoolManager.cpp" "SessionWorkItem.h" "ThreadPoolManager.h" "QrsSearcherProcessDelegation.cpp" "QrsResponse.cpp" "QrsChainManagerCreator.cpp" "Session.h" "QrsRequest.h" "ServiceDegrade.h" "QrsSqlHandler.h" "QrsArpcSession.h" "SearcherResource.h" "QrsChainManagerCreator.h" "QrsArpcSqlSession.cpp" "QrsSearcherHandler.h" "SearcherResourceCreator.h" "SessionPool.h" "Session.cpp" "QrsSearchConfig.h" "test/" "QrsRequest.cpp" "QrsSearchConfig.cpp" "SConscript" "./" "SrcMetrics.cpp" "HitSummarySchemaCache.cpp" "SrcMetrics.h" "ServiceDegrade.cpp" "RpcContextUtil.cpp" "SessionPool.cpp" "QrsSessionSearchResult.h" "QrsSearcherHandler.cpp" "QrsSqlHandler.cpp" "HitSummarySchemaCache.h" "QrsArpcSqlSession.h" "QrsResponse.h" "SearcherResourceCreator.cpp" "QrsSessionSearchRequest.h" "QrsArpcSession.cpp" "QrsSearcherProcessDelegation.h" "SessionWorkItem.cpp")
+
+ ("/ssd/shenfu/sql/workdir/" (23662 25731 599687 742000) "../" "stopContainer.sh" "ha3/" ".emacs.d/" ".gnupg/" "sshme" ".group" "after_start.sh" ".local/" "./" "logs/" ".gitconfig" ".viminfo" ".bash_history" ".passwd" ".ssh/")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/turing/" (23648 60758 704248 85000) "../" "variant/" "qrs/" "searcher/" "ops/" "SConscript" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/turing/searcher/" (23662 22665 849759 230000) "../" "SearcherBiz.h" "DefaultSqlBiz.cpp" "SearcherServiceCreator.cpp" "DefaultAggBiz.cpp" "SearcherContext.cpp" "SearcherContext.h" "test/" "BasicSearcherContext.cpp" "SearcherServiceSnapshot.cpp" "SConscript" "./" "SearcherBiz.cpp" "BasicSearcherContext.h" "SearcherServiceSnapshot.h" "DefaultSqlBiz.h" "DefaultAggBiz.h" "SearcherServiceImpl.h" "SearcherServiceImpl.cpp")
+
+ ("/home/xingming.xuxm/" (23071 40619 775679 103000) ".bash_logout" "./" ".bash_history" "../" ".bashrc" ".emacs" ".bash_profile" ".ssh/" ".emacs.d/" "1.tar")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/ops/project/" (23662 18043 313326 583000) "../" "ProjectOp.h" "test/" "ProjectOp.cpp" "SConscript" "./" "ProjectKernel.cpp" "ProjectKernel.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/qrs/" (23649 12363 170917 46000) "QrsModuleFactory.h" "../" "MatchDocs2Hits.cpp" "CheckSummaryProcessor.cpp" "CheckMatchVisitor.h" "TransAnd2OrVisitor.cpp" "MatchDocs2Hits.h" "LayerClauseValidator.h" "IndexLimitQueryVisitor.h" "RequestParserProcessor.cpp" "CheckSummaryProcessor.h" "QrsChainConfigurator.cpp" "QrsSearchProcessor.cpp" "QrsChainConfig.h" "CheckMatchVisitor.cpp" "RequestValidateProcessor.cpp" "MatchInfoProcessor.cpp" "ParsedQueryVisitor.h" "PageDistinctSelector.h" "RequestValidateProcessor.h" "MatchInfoProcessor.h" "QrsChainManager.h" "QrsChainManagerConfigurator.cpp" "PageDistinctProcessor.cpp" "QrsChainConfigurator.h" "test/" "PageDistinctHit.h" "perftest/" "PageDistinctHitConvertor.h" "QueryFlatten.cpp" "QueryValidator.h" "ParsedQueryVisitor.cpp" "RequestValidator.cpp" "QueryFlatten.h" "ConfigClauseValidator.cpp" "PageDistinctHitConvertor.cpp" "StopWordsCleaner.cpp" "SConscript" "./" "IndexLimitQueryVisitor.cpp" "RequestParserProcessor.h" "QueryTokenizer.cpp" "PageDistinctProcessor.h" "QueryTokenizer.h" "RequestValidator.h" "QrsProcessor.h" "ConfigClauseValidator.h" "LayerClauseValidator.cpp" "TransAnd2OrVisitor.h" "PageDistinctSelector.cpp" "QueryValidator.cpp" "StopWordsCleaner.h" "QrsChainManagerConfigurator.h" "QrsChainManager.cpp" "QrsProcessor.cpp" "QrsSearchProcessor.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/framework/" (23661 6068 430363 894000) "../" "GraphTransfer.cpp" "SqlHttpRequest.h" "SqlHttpResponse.h" "SqlHttpRequestGenerator.h" "GraphTransfer.h" "test/" "SqlPlanResponse.h" "SqlHttpResponse.cpp" "SqlPlanRequest.h" "SConscript" "./" "SqlHttpRequest.cpp" "SqlHttpRequestGenerator.cpp" "CalcitePlan.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/sql/" (23661 10878 296635 28000) "../" "runtime_testdata/" "ops/" "resource/" "rank/" "data/" "framework/" "SConscript" "./")
+
+ ("/ssd/shenfu/sql/workdir/ha3/ha3/" (23658 21444 164665 998000) "../" "queryparser/" "config/" "qrs/" "worker/" "func_expression/" "summary/" "proto/" "proxy/" "rank/" "config.h" "version.h.in" "sql/" "util/" "test/" "index/" "common/" "turing/" "common.h" "SConscript" "./" "service/" "query_executor/" "cava/" "arpc_client/" "sorter/" "monitor/" "search/" "config.cpp" "FakeEntry.cpp" "isearch.h")
+
+ ("/ssd/shenfu/sql/workdir/ha3/" (23662 24780 724053 68000) "patch" "../" "build/" "runtime_testdata/" ".cise.yml" "dockerfiles/" "ha3/" "COPYING" "ha3_sdk/" "bin/" "ChangeLog" "templates/" "default_conf/" "build_options.py" "README" "manifest/" "SConstruct" ".git/" "config.log" "_build.spec" "configure.ac" ".sconsign.dblite" "doc/" "SConscript" ".gitignore" "./" "tools/" "cava/" "config_converter.py" "testdata/" "simple_agg/" "NEWS" "logs/" ".sconf_temp/" "misc/" "json1.py")
+
+ ("/ha3_develop/" (23633 23119 490816 713000) ".gitignore" "after_start.sh" "run_case.sh" "clean.py" "ha3.spec" "submodule_init.sh" "ps.sh" "testlibs/" "bootstrap.sh" "plugin_compile.sh" "clean_plugin.sh" "run_case_hippo.json" "createPrivateContainerMount.sh" "dir_init.sh" ".ssh/" "build_spec_analysis.py" "run_case.py" ".passwd" ".gdbinit" "source_code" "search_test/" "buildrpm.sh" ".git/" "../" "merge_result.py" ".gitmodules" "./" "example/" "plugin_abxp.conf" "template/" ".group")
+
+ ("/ssd/shenfu/rs_mainse_offline_config/" (23659 29738 188677 318000) "../" "AliTokenizer.conf" "postcode.json" "plugins/" "build_app.json" "analyzer.json" "combinetag.txt" ".git/" "summary_shrink.dict" "./" "schemas/" "data_tables/" "download_schema.sh" "pluginsConf/" "c2c_same_query.txt.utf_8" "provcity.txt" "clusters/")
+
+ ("/home/yunji.qw/" (23624 21937 938773 255000) ".bashrc" ".bash_history" ".bash_logout" ".zshrc" ".emacs" ".ssh/" ".bash_profile" "../" "./")
+
+ ("/home/jiaming.tjm/rs_mainse_offline_config/schemas/" (23575 1816 525030 798000) "mainse_summary_schema.json" "mainse_searcher_search_schema.json" "mainse_coupon_search_schema.json" "mainse_searcher_bad_search_schema.json" "mainse_inshop_search_schema.json" "mainse_excellent_search_schema.json" "../" "./")
+
+ ("/home/jiaming.tjm/rs_mainse_offline_config/" (23575 1810 59101 382000) "clusters/" ".git/" "schemas/" "provcity.txt" "summary_shrink.dict" "analyzer.json" "data_tables/" "download_schema.sh" "plugins/" "build_app.json" "c2c_same_query.txt.utf_8" "AliTokenizer.conf" "combinetag.txt" "postcode.json" "pluginsConf/" "../" "./")
+
+ ("/home/jiaming.tjm/rs_mainse_online_search_config/" (23569 47903 216968 848000) "hobbit_inshop/" "qrs.json" ".git/" "readme" "hobbit.json" "InshopSearchOptimizeConfig.json" "hobbit/" "cava/" "plugins/" "LevelSearchRules.json" "SearchOptimizeConfig.json" "pluginsConf/" "hobbit_inshop.json" "zones/" "../" "./")
+
+ ("/home/jiaming.tjm/shicheng/" (23574 15623 902891 7000) "shicheng/" "a.out" "Array.cpp" "Array.h" "Employee.cpp" "main.cpp" "Employee.h" "../" "./")
+
+ ("/home/jiaming.tjm/suez_ops/common/" (23513 21167 836837 40000) "noticentersdk.py" "tf_search_ops.py" "cm/" "odps_client.py" "error_code_exception.py" "vipserver_wrapper.py" "loop_runner.py" "cm2_wrapper.py" "config_manager.py" "work_manager.py" "db.py" "error_collect.py" "bs_hippo.json" "script_main.py" "status.py" "__init__.py" "online_table.json" "rtp_config_manager.json" "table_object_define.py" "version_compatibility.py" "suez_qrs.json" "build_service_interface.py" "zk_wrapper.py" "admin_caller.py" "config_cache.py" "data_accessor.py" "odps_operator_util.py" "resource_consumption_analyzer.py" "hadoop.py" "SConscript" "metric_gather_wrapper.py" "oss.py" "test/" "service_discovery_wrapper.py" "bs_adapter.py" "builtin_metric.py" "bs_admin.json" "suez_rank.json" "suez_searcher.json" "kmonitor_reporter.py" "namespace_tree.py" "madrox_adapter.py" "file_lock.py" "alert.py" "convert_graph.py" "suez_admin.json" "mongodb_adapter.py" "sql_operator_util.py" "multi_thread_work_base.py" "zk_pool.py" "util.py" "suez_api.py" "data_validate.py" "mysql_adapter.py" "file_reader.py" "local_suez_api.py" "libtf_search_opdef.so" "shell_executor.py" "local_bs_adapter.py" "../" "daemon.py" "./")
+
+ ("/home/jiaming.tjm/emacs-26.1/" (23407 46324 254062 828000) ".dir-locals.el" "oldXMenu/" "build/" "ChangeLog" "autogen.sh" "autom4te.cache/" "build-aux/" "admin/" "leim/" "configure" "Makefile.in" "nextstep/" "configure.ac" "ChangeLog.3" "lwlib/" "BUGS" "lib-src/" "aclocal.m4" "etc/" "src/" "CONTRIBUTE" "ChangeLog.1" "INSTALL" "info/" "lisp/" "config.status" "config.log" "msdos/" "config.bat" "nt/" "ChangeLog.2" "make-dist" "site-lisp/" "Makefile" "m4/" "COPYING" "modules/" "lib/" "../" "README" "./" "doc/")
+
+ ("/home/jiaming.tjm/tmp/" (23405 25447 73287 458000) "a.out" "a" "a.cpp" "cava/" "../" "./")
+
+ ("/home/xingming.xuxm/tmp_test/" (23381 21732 282907 329000) "a.out" "a.cpp" "../" "./")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/turing/util/" (23373 46193 955507 220000) "../" "UrlEncode.cpp" "UrlEncode.h" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/turing/ops/" (23373 46193 938506 997000) "BeProxyRequestGenerator.h" "../" "test/" "./")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/turing/common/" (23373 46193 936506 971000) "Closure.h" "Tracer.cpp" "TimeoutTerminator.cpp" "PluginConfig.h" "../" "SortExprMeta.h" "Tracer.h" "CavaJitWrapper.h" "FileUtil.cpp" "BizInfo.cpp" "CompileWorkItem.cpp" "IndexPartitionWrapper.cpp" "CompileWorkItem.h" "SharedObjectMap.cpp" "test/" "TimeoutTerminator.h" "RuntimeObjectBase.h" "RunIdAllocator.h" "SessionResource.h" "SuezCavaAllocator.h" "CommonDefine.h" "SessionResource.cpp" "PoolCache.h" "WorkerParam.h" "RuntimeState.h" "SharedObjectMap.h" "RunIdAllocator.cpp" "JoinConfigInfo.cpp" "CavaConfig.h" "CavaJitWrapper.cpp" "PoolCache.cpp" "BizInfo.h" "PoolConfig.h" "Closure.cpp" "IndexPartitionWrapper.h" "JoinConfigInfo.h" "CavaModuleCache.h" "QueryTerminator.h" "RuntimeState.cpp" "MultiTableWrapper.cpp" "MultiTableWrapper.h" "WorkerParam.cpp" "FileUtil.h" "Location.h" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/turing/" (23373 46193 954507 207000) "metrics/" "ops/" "../" "proto/" "expression/" "common/" "search/" "OpLib.cpp" "BUILD" "util/" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/suez/" (23363 19689 543883 720000) "admin/" "../" "common.h" "proto/" "deploy/" "table/" "heartbeat/" "common/" "config/" "search/" "turing/" "worker/" "BUILD" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/suez/" (23383 3295 641571 201000) ".sconsign.dblite" "README.md" "bin/" "build/" "testdata/" "../" "misc/" "_build.spec" "SConstruct" "build_options.py" "suez.patch" "config_example/" "suez/" ".git/" ".gitignore" "build_options.pyc" "WORKSPACE" "config.log" "./" ".sconf_temp/" "build_options.py~" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/" (23390 53578 471964 474000) "indexlib_plugin/" "worker_framework/" "README.md" "basic_bs_plugins/" "carbon/" "unittest_framework/" "patchs/" "../" "sap_eagle/" "arpc/" "gig/" "abxp.conf" "rpm/" "kv_client/" "build.sh" "build_options.py" "turing_plugins2/" "resource_reader/" "autil/" "hobbit_apps/" "test_tools/" "indexlib/" "tensorflow/" "hippo/" "cava/" "basic_ops/" "matchdoc/" "sap_util/" "funcs" "suez/" "cm_basic/" ".git/" "_external/" "swift/" "igraph_client_cpp/" "fslib_http_plugin/" "be_turing/" "fslib_hdfs_plugin/" "build_options_template.py" "master_framework/" "ha3_plugins/" "cm_subscriber/" "odps_tunnel/" "hb_node_manager/" "hb_node/" "deploy_express2/" "build_service/" "./" "http_arpc/" "fslib_zookeeper_plugin/" "tmp/" "fslib/" "amonitor/" "sap_easy/")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/basic_ops/" (23381 17760 166665 2000) ".sconsign.dblite" "README.md" "build/" "testdata/" "runtime_testdata/" "../" "misc/" "ops_test.log" "_build.spec" "SConstruct" "build_options.py" "basic_ops/" ".git/" ".gitignore" "build_options.pyc" "config.log" "./" ".sconf_temp/" "build_options.py~" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/basic_ops/basic_ops/" (23376 23799 374475 129000) "ops/" "../" "variant/" "common/" "util/" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/basic_ops/basic_ops/ops/" (23363 19763 955838 30000) "../" "igraph/" "sea/" "test/" "basic/" "be/" "./" "SConscript")
+
+ ("/home/xingming.xuxm/turing2/basic_ops_compile/basic_ops/basic_ops/ops/basic/" (23376 23799 393475 372000) "InnerJoinOp.cpp" "KkvScanOp.h" "../" "TracerInitOp.cpp" "PackTensorFromKvPairOp.cpp" "InnerJoinOp.h" "ScopeLatencyOp.cpp" "ScorerOp.cpp" "test/" "SorterOp.cpp" "OpDefs.cpp" "ExtractTensorFromRawTensorOp.cpp" "QueryDecodeOp.cpp" "Json2FormatOp.cpp" "KkvScanOp.cpp" "FillMatchTypeOp.cpp" "UpdateReferencLevelOp.cpp" "InFilterOp.cpp" "FilterOp.cpp" "TracerOutputOp.cpp" "ExtractTriggerInfoOp.cpp" "SameTypeUnionOp.cpp" "SplitMatchDocOp.cpp" "./" "SearcherJson2FormatOp.cpp" "SConscript")
+
+ ("/home/xingming.xuxm/cava_mock_test/cava/" (23282 43145 169835 309000) "mock/" "../" "sample/" "version" "ha3_cava_config.json" "share/" "plugins/" "CavaTest" "ha3/" "./")
+
+ ("/home/xingming.xuxm/cava_mock_test/" (23283 44633 973789 644000) "README.md" "runTestCase.sh" "../" "alixxx/" "initApp.sh" "cava/" ".git/" ".gitignore" "mock.log" "mainse/" "./")
+
+ ("/home/xingming.xuxm/cava_mock_test/scorer/" (23265 28508 801178 457000) "SearcherFirstScorer.cava" "../" "SampleScorer.cava" "./" "SearcherSecondScorer.cava")
+
+ ("/home/xingming.xuxm/cava/" (23248 40782 30987 13000) ".sconsign.dblite" ".cise.yml" "README.md" "build/" "testdata/" "runtime_testdata/" "../" "_build.spec" "SConstruct" "build_options.py" "share/" "cava/" "config/" ".git/" ".gitignore" "docs/" "tools/" "./" "SConscript")
+
+ ("/home/xingming.xuxm/cava_mock_test/test/" (23265 24976 164499 77000) "../" "TestSecond.cava" "TestCase.cava" "TestFirst.cava" "./")
+
+ ("/ha3_develop/source_code/ha3/ha3/common/" (23061 13488 297429 184000) "PBResultFormatter.cpp" "CompressTypeConvertor.cpp" "NumberTerm.cpp" "QueryTermVisitor.cpp" "AndQuery.cpp" "Hit.cpp" "test/" "SConscript" "GlobalIdentifier.cpp" "ClusterClause.h" "Term.h" "MultiErrorResult.cpp" "SearcherCacheClause.h" "AggregateResult.cpp" "VariableReference.h" "MultiTermQuery.h" "VirtualAttrConvertor.h" "VariableTypeTraits.h" "MultiLevelRangeSet.cpp" "AttributeClause.h" "Tracer.h" "ReturnInfo.cpp" "TimeoutTerminator.h" "AggregateResult.h" "OptimizerClause.h" "PKFilterClause.h" "ConfigClause.cpp" "AttributeItem.h" "AccessLog.cpp" "ClauseBase.cpp" "VariableSlabAllocator.cpp" "QueryClause.h" "SummaryHit.h" "WorkerAddress.cpp" "HaPathDefs.h" "RankHint.cpp" "AggResultReader.cpp" "perftest/" "RequestCacheKeyGenerator.h" "AccessLog.h" "ResultFormatter.cpp" "Hit.h" "IndexScanner.h" "VariableSlab.h" "CompressTypeConvertor.h" "MultiTermQuery.cpp" "Hits.cpp" "SortDescription.h" "SearcherCacheClause.cpp" "ConfigClause.h" "SortDescription.cpp" "VariableReference.cpp" "PhaseOneSearchInfo.h" "DistinctDescription.cpp" "TermQuery.h" "PhraseQuery.h" "QueryTerminator.cpp" "FilterClause.h" "AccessCounterLog.cpp" "KVPairClause.h" "XMLResultFormatter.cpp" "XMLResultFormatter.h" "NumberQuery.h" "AndQuery.h" "FilterClause.cpp" "SummaryHit.cpp" "AttributeItem.cpp" "VirtualAttributeClause.h" "TermQuery.cpp" "AnalyzerClause.h" "LayerDescription.h" "OrQuery.h" "Query.h" "OrQuery.cpp" "RankHint.h" "RankSortClause.h" "AggregateDescription.cpp" "AggregateClause.h" "VirtualAttrConvertor.cpp" "QueryTermVisitor.h" "QueryTerminator.h" "LayerDescription.cpp" "MatchDocs.h" "NumberTerm.h" "Result.h" "RequestCacheKeyGenerator.cpp" "DocIdentifier.cpp" "RankClause.cpp" "LevelClause.h" "FinalSortClause.h" "ClusterClause.cpp" "RankClause.h" "AggregateDescription.h" "ResultFormatter.h" "AnalyzerClause.cpp" "ReturnInfo.h" "DocIdClause.h" "QueryVisitor.h" "Request.cpp" "PKFilterClause.cpp" "SortExprMeta.cpp" "RankSortClause.cpp" "AggResultReader.h" "SubSlabAccessor.h" "ReferenceIdManager.h" "Term.cpp" "RangeSet.cpp" "QueryLayerClause.cpp" "AttributeClause.cpp" "MatchDocs.cpp" "DistinctClause.cpp" "DistinctDescription.h" "FetchSummaryClause.cpp" "VariableSlabSerializer.h" "SubSlabAccessor.cpp" "DocIdentifier.h" "PBResultFormatter.h" "FieldTypeTraits.h" "QueryClause.cpp" "ErrorResult.cpp" "PhaseOneSearchInfo.cpp" "DataProvider.cpp" "FetchSummaryClause.h" "AndNotQuery.cpp" "MultiLevelRangeSet.h" "NumberQuery.cpp" "WorkerAddress.h" "SwiftPartitionUtil.cpp" "GlobalIdentifier.h" "SortClause.cpp" "SortExprMeta.h" "Query.cpp" "FinalSortClause.cpp" "SwiftPartitionUtil.h" "RankSortDescription.h" "DataProvider.h" "Hits.h" "AggFunDescription.h" "ErrorDefine.ed" "VirtualAttributeClause.cpp" "DistinctClause.h" "PBResult.proto" "ModifyQueryVisitor.h" "QrsSearchInfo.h" "DisplayVersion.h" "IndexScanner.cpp" "VariableSlabSerializer.cpp" "RankQuery.h" "Request.h" "RangeSet.h" "DisplayVersion.cpp" "AggregateClause.cpp" "KVPairClause.cpp" "Result.cpp" "VariableSlabAllocator.h" "RankQuery.cpp" "QueryLayerClause.h" "ErrorResult.h" "PhraseQuery.cpp" "SortClause.h" "AccessCounterLog.h" "HealthCheckClause.h" "RankSortDescription.cpp" "MultiErrorResult.h" "Tracer.cpp" "DocIdClause.cpp" "HaPathDefs.cpp" "TimeoutTerminator.cpp" "OptimizerClause.cpp" "HealthCheckClause.cpp" "AndNotQuery.h" "MatchDoc.h" "AggFunDescription.cpp" "ClauseBase.h" "../" "./")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config1/pluginsConf/" (23062 16740 586769 37000) "./" "one_qrs.json" "../" "one_function_bundle.json" "one_summary.json" "macroReplace.json" "one_function.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/zones/" (23063 47106 510468 637000) "./" "../" "mainse_searcher_bad_search/" "mainse_searcher_search/" "mainse_inshop_search/" "mainse_excellent_search/" "mainse_coupon_search/" "mainse_summary/")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config1/" (23062 16381 388116 386000) "plugins/" "readme" "./" "pluginsConf/" "../" "hobbit_inshop.json" "hobbit/" "zones/" "SearchOptimizeConfig.json" ".git/" "qrs.json" "hobbit.json" "hobbit_inshop/" "InshopSearchOptimizeConfig.json" "LevelSearchRules.json")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_online_search_config/plugins/" (23059 59460 413932 38000) "./" "../" "libHobbit.so" "libHobbitSorter.so" "libPluginOnline.so")
+
+ ("/home/haiyu.hanghy/git/rs_mainse_offline_config/data_tables/" (23058 21312 710292 785000) "./" "mainse_table.json" "../")
+
+ ("/home/haiyu.hanghy/git/" (23059 51372 947288 7000) "mainse_customized_index_config/" "compare_schema.py" "inshop_offline_config/" "ha3tutorial/" "rs_plugins_master/" "search_test/" "worker_framework/" "http_arpc/" "script/" "rs_packager/" "wireless_mainse_rank_online_config/" "cm_basic/" "diff/" "rs_mainse_online_search_config1/" "./" "ConfigRewrite.h" "_external/" "hobbit_apps/" "ha3_docker/" "../" "rs_mainse_online_search_config/" "rs_pc/" "mainse_online_config_discnt/" "ha3_plugins/" "topic_search/" "ha3_packager_new/" "mainse/" "inshop_online_config.tar" "ha3_develop_tools_new/" "inshop_online_config/" "ha3_plugins_master/" "engine_performance_optimization/" "tmall_offline_config/" "tisplus-agent/" "package/" "tpp_summary_offline_config/" "hobbit_algo_master/" "deploy_express2/" "rs_mainse_offline_config/" "tools/" "d2_ops/" "repo_d/" "rank_service_develop_tools/" "rank_service/" "lz4/" "mainse_offline_config/" "tmall/" "ha3_packager/" "mainse_taobao_up_config/" "inshop_offline_config.tar" "offline_bts/" "hobbit_algo/" "rs_plugins/" "build_service/" "gig/" "ha3_manual/" "tmall_lab_online_config/" "ha3_develop_tools/" "hadoop_java_packager/" "search_pe_rs-0.1.0-release.x86_64.rpm" "mainse_offline_config1/" "indexlib/" "suez/" "1111/" "env" "cluster-tools/" "ha3/" "tmall_online_config/" "swift_systemtest_lib/" "autil/" "tpp_summary_online_config/" "rs_mainse_online_rank_config1/" "hobbit_apps_master/" "rs_mainse_online_rank_config/" "mainse_online_config/" "offline_build_algorithm/" "tmp/" "carbon/" "suez_ops/" "ha3_systemtest_lib/" "expression/" "rs_wap/" "rs_mainse_lab_rank_config/" "matchdoc/" "ha3_plugins_indexlib12/" "unicorn_master/" "fslib/" "_build.spec" "ConfigRewrite.cpp" "polyglot/" "abench/" "unicorn/")
+
+ ("/home/haiyu.hanghy/tmp/" (23061 1597 728593 865000) "union_field" "openblas-openmp-0.2.19-3.el7.x86_64.rpm" "openblas-openmp64_-0.2.19-3.el7.x86_64.rpm" "ha3_plugins-devel-0.6.2-1037229.el7.x86_64.rpm" "mainse_searcher_search_cluster.json" "part-999" "feature_generator-0.2.0-rc_3.alios7.x86_64.rpm" "indexlib-2.11.2-rc_4.alios7.x86_64.rpm" "openblas-0.2.19-2.alios7.x86_64.rpm.1" "mainse_algo_build/" "lib64/" "test/" "matchdoc-devel-0.1.0-rc_1.alios7.x86_64.rpm" "ha3_runtime-devel-3.0.0-nightly_201612021625.alios7.x86_64.rpm" "core-57648-cpio-10624-1482148119" "qrs_zlib0920.tar" "mainse_excellent_search_cluster.json" "rs_packager/" "qrs_snappy0920.tar" "tmall_taobao_up_1488448896.tar" "core-57648-cpio-17724-1482148128" "mainse_taobao_up/" "expression-devel-0.2.0-rc_1.alios7.x86_64.rpm" "qrs_snappy2_0920.tar" "#ana_tpp_log.py#" "./" "openblas-devel-0.2.19-3.el7.x86_64.rpm" "index_fields" "existed_index" "ha3_usr/" "ha3_runtime-3.0.0/" "_external/" "../" "rs_plugins-0.1.1-rc_1.x86_64.rpm" "abench_log/" "abench_log_20170407.tar" "rank_service-0.1.0-rc_1.alios7.x86_64.rpm" "mainse_inshop_search_cluster.json" "openblas-serial64-0.2.19-3.el7.x86_64.rpm" "libPluginApp.so" "onequery" "readindexfields.py" "access.log.20171013231131-001" "openblas-0.2.19-3.el7.x86_64.rpm" "openblas-threads64_-0.2.19-3.el7.x86_64.rpm" "modify_field_sort091312" "patch/" "search_pe_ha3-3.0.0-release.x86_64.rpm" "expression-0.2.0-rc_1.alios7.x86_64.rpm" "result_config_fields" "libPluginOffline.so" "libHobbitSorter.so" "ha3_runtime-3.0.0-rc_18.alios7.x86_64.rpm" "openblas-threads-0.2.19-3.el7.x86_64.rpm" "openblas-0.2.19-2.alios7.x86_64.rpm" "qrs0920.tar" "mainse_taobao_up_1480682263.tar" "cache/" "good0912.tar" "mainse_taobao_up_bak/" "mergefield" "algo_build" "hadoop/" "openblas-openmp64-0.2.19-3.el7.x86_64.rpm" "mainse_searcher_bad_search_cluster.json" "ha3_packager/" "mainse_searcher_rank_cluster.json" "t-search-merge-c2c-0.0.1-20170807173854.alios7.x86_64.rpm" "mainse_coupon_search_cluster.json" "modify_field_sort091304" "tpp_query" "pe_hadoop-2.2.0.tgz" "openblas-static-0.2.19-3.el7.x86_64.rpm.1" "opensearch" "ha3_runtime-3.0.1-rc_1.alios7.x86_64.rpm" "openblas-serial64_-0.2.19-3.el7.x86_64.rpm" "libCommonMerge.so" "search_pe_rs-0.1.0-release.x86_64.rpm" "ana_tpp_log.py" "#ana_field.py#" "excellent.tar" "libPluginOnline.so" "t-search-merge-c2c-2.0.0-20170809194026.alios7.x86_64.rpm" "rs_plugins-0.1.2-rc_1.x86_64.rpm" "ha3/" "update_merge_data.py" "home/" "autil-0.10.4-rc_2.alios7.x86_64.rpm" "openblas-threads64-0.2.19-3.el7.x86_64.rpm" "rs_plugins-0.1.1-rc_2.x86_64.rpm" "tmp/" "suez-0.2.1-rc_2.alios7.x86_64.rpm" "lib/" "openblas-static-0.2.19-3.el7.x86_64.rpm" "#result_config_fields#" "tmall_algo_build.tgz" "modify_field_sort" "mainse_summary_cluster.json" "ha3_plugins-devel-0.6.0-791811.el7.x86_64.rpm" "ha3_runtime-3.0.0.tar.gz" "ana_field.py" "testrename/" "part-999-0" "#update_merge_data.py#" "openblas-devel-0.2.19-3.el7.x86_64.rpm.1" "expression-0.2.0-rc_1.alios7.x86_64.rpm.1" "sample" "indexs" "indexlib-2.11.2-rc_3.alios7.x86_64.rpm")
+
+ ("/ha3_develop/search_test/prj_conf/" (23054 54174 648584 816000) "ha_tools.conf.template" "apsara_log_conf.json" "cm_ctrl_log.cfg" "build_serice_config/" "./" "myrepo.repo" "abxp_module_svn.conf.template" "__init__.py" "../" "deploy_express_tools.conf.template" "config_require_many_machines/" "prj_ha3_suez.conf.template" "hippo_pe/" "deploy_express_tools.conf" "testvar_define.py" "bs_tools.conf.template" "bs_tools.conf" "ha_tools.conf" "prj_ha3_suez.conf" "cm_ctrl.conf.template" "abxp_ha_suez.conf.template" "abxp_module_svn.conf" ".#abxp_ha_suez.conf" "cm_ctrl.conf" "abxp_ha_suez.conf" "cm_ctrl")
+
+ ("/home/haiyu.hanghy/git/tmall_offline_config/" (22838 40798 691168 875000) "plugins/" "install_depend_lib.sh" "./" "data_tables/" "../" "postcode.json" "schemas/" "AliTokenizer.conf" "clusters/" ".git/" "summary_shrink.dict" "analyzer.json" "provcity.txt" "plugins_conf/")
+
+ ("/ha3_develop/source_code/http_arpc/http_arpc/" (23054 54179 68669 361000) "test/" "SConscript" "#HTTPRPCServerClosure.cpp#" "./" "ProtoJsonizer.h" "../" "HTTPRPCServer.h" "HTTPRPCServerAdapter.cpp" "HTTPRPCServerClosure.cpp" "HTTPRPCServerWorkItem.h" "Log.cpp" "HTTPRPCServer.cpp" "HTTPRPCServerAdapter.h" "HTTPANetApp.h" "BUILD" "Log.h" "HTTPRPCController.cpp" "ProtoJsonizer.cpp" "HTTPRPCServerWorkItem.cpp" "HTTPRPCController.h" "HTTPANetApp.cpp" "HTTPRPCServerClosure.h" "HTTPRPCControllerBase.h")
+
+ ("/ha3_develop/source_code/ha3_plugins/pluginFramework/app/field_builder/" (23058 21017 911739 718000) "docs/" "JoinFieldProcessor.h" "test/" "SConscript" "SimpleDocument.h" "Duplicator.h" "SplitParser.h" "CSTTimeBuilder.cpp" "SplitFieldProcessor.h" "SplitProcessor.h" "./" "ValidateDenseModelProcessor.h" "DateTimeProcessor.h" "RegionDisCountBuild.cpp" "SplitProcessor.cpp" "../" "KeyValueFieldEncodeProcessor.h" "SplitFieldExProcessor.cpp" "RegionDisCountBuild.h" "BitwiseProcessor.h" "FieldAnalyzerSpecifyProcessor.cpp" "ReplaceFieldValue.h" "FormatIntProcessor.h" "NickProcessor.cpp" "UniqProcessor.h" "SplitFieldProcessor.cpp" "DiscountBuild.h" "FormatIntProcessor.cpp" "ICFeaturesProcessor.cpp" "ICFieldProcessor.cpp" "NormalizeProcessor.h" "ReplaceFieldValue.cpp" "ICFeaturesProcessor.h" "BitwiseProcessor.cpp" "FieldAnalyzerSpecifyProcessor.h" "JoinFieldProcessor.cpp" "SortProcessor.cpp" "DateTimeProcessor.cpp" "NormalizeProcessor.cpp" "KeyValueFieldEncodeProcessor.cpp" "SortProcessor.h" "UniqProcessor.cpp" "SplitParser.cpp" "DiscountBuild.cpp" "SplitFieldExProcessor.h" "Duplicator.cpp" "CSTTimeBuilder.h" "ICFieldProcessor.h" "ValidateDenseModelProcessor.cpp" "NickProcessor.h")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

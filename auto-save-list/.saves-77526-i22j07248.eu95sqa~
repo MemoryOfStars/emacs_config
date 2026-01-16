@@ -1,0 +1,12 @@
+/ha3_develop/testlibs/suez_testlib/suez/suez_test_base.py
+/ha3_develop/testlibs/suez_testlib/suez/#suez_test_base.py#
+/ha3_develop/testlibs/ha3_systemtest_lib/searchtest_lib/search_test_base.py
+/ha3_develop/testlibs/ha3_systemtest_lib/searchtest_lib/#search_test_base.py#
+/ha3_develop/testlibs/ha3_systemtest_lib/searchtest_lib/bs_helper.py
+/ha3_develop/testlibs/ha3_systemtest_lib/searchtest_lib/#bs_helper.py#
+/ha3_develop/search_test/grp_exactlyAgg_local_test/sut_aggregate_sample_jit.py
+/ha3_develop/search_test/grp_exactlyAgg_local_test/#sut_aggregate_sample_jit.py#
+/ha3_develop/search_test/grp_plugin_local_test/plugin_code/plugin_functions/OperatorFuncInterface.h
+/ha3_develop/search_test/grp_plugin_local_test/plugin_code/plugin_functions/#OperatorFuncInterface.h#
+/ha3_develop/search_test/grp_plugin_local_test/plugin_code/plugin_functions/OperatorFuncInterface.cpp
+/ha3_develop/search_test/grp_plugin_local_test/plugin_code/plugin_functions/#OperatorFuncInterface.cpp#
