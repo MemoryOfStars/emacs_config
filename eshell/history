@@ -1,23 +1,4 @@
 ls
-cd platform/tenant/
-ls
-cd ..
-ls
-cd ...
-cd proto/
-ls
-ls
-cd ..
-cd deploy/kubernetes/kustomize/overlays/
-ls
-cd test/
-ls
-ls
-cd ..
-ls
-cd ...
-cd ...
-ls
 cd app/
 ls
 cd idp/
@@ -126,3 +107,22 @@ cd .emacs.d/
 ls
 find . -iname "sql.el"
 find . -iname "*sql*"
+git fetch origin main
+git remote -v
+ssh -T git@github.com
+ls
+cd ..
+ls
+cd .emacs.d/
+ls
+cd ..
+ls
+cd code/
+l
+cd oa-saas/saas-server/
+ls
+ls
+cd ..
+ls
+cd TrustRouterAI-Fullstack-Demo/
+ls

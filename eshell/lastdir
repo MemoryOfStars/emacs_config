@@ -1,6 +1,3 @@
-/Users/mingxuan.gmx/code/oa-saas/saas-server/internal
-/Users/mingxuan.gmx/code/oa-saas/saas-server/app/platform/cmd/internal/logic
-/Users/mingxuan.gmx/code/oa-saas/saas-server/app/org
 /Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal
 /Users/mingxuan.gmx/code/oa-saas/saas-server/app/org/cmd/internal/logic
 /Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/tenant
@@ -27,7 +24,10 @@
 /Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform
 /Users/mingxuan.gmx/code/oa-saas/saas-server/proto/platform/tenant
 ~
+~/.emacs.d
 /Users/mingxuan.gmx/.emacs.d
-/Users/mingxuan.gmx/code
 /Users/mingxuan.gmx
-/Users/mingxuan.gmx/.emacs.d
+/Users/mingxuan.gmx/code/oa-saas/saas-server
+/Users/mingxuan.gmx/code/go_test
+/Users/mingxuan.gmx/code
+/Users/mingxuan.gmx/code/TrustRouterAI-Fullstack-Demo

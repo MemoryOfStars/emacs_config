@@ -1,0 +1,4 @@
+/Users/mingxuan.gmx/.emacs.d/elpa/vterm-20260626.1906/build/CMakeFiles/vterm-module.dir
+/Users/mingxuan.gmx/.emacs.d/elpa/vterm-20260626.1906/build/CMakeFiles/run.dir
+/Users/mingxuan.gmx/.emacs.d/elpa/vterm-20260626.1906/build/CMakeFiles/edit_cache.dir
+/Users/mingxuan.gmx/.emacs.d/elpa/vterm-20260626.1906/build/CMakeFiles/rebuild_cache.dir

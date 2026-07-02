@@ -7,10 +7,10 @@
 
 ;; 设置 sql-mysql 的默认连接参数
 (setq sql-mysql-login-params
-      '((user :default "root")
-        (database :default "platform_test")
-        (password :default "")
-        (server :default "a7c75ac3e89614e488816fcff3f7ce86-827866719.ap-southeast-1.elb.amazonaws.com")
+      '((user :default "idp")
+        (database :default "platform")
+        (password :default "openIM123")
+        (server :default "a3dcf642ceaa1495aba53b225b7c0be3-484002647.ap-southeast-1.elb.amazonaws.com")
         (port :default 3306)))
 
 ;; 禁用 sql-mode 中的自动换行（视觉换行）
@@ -538,6 +538,31 @@
 (put 'scroll-left 'disabled nil)
 
 
+;; =============
+;; claude-code.el
+;; =============
+;; NonGNU ELPA for eat
+(add-to-list 'package-archives
+             '("nongnu" . "https://elpa.nongnu.org/nongnu/") t)
+
+;; Install packages if not already installed
+(unless (package-installed-p 'eat)
+  (package-refresh-contents)
+  (package-install 'eat))
+(unless (package-installed-p 'inheritenv)
+  (package-vc-install "https://github.com/purcell/inheritenv"))
+(unless (package-installed-p 'claude-code)
+  (package-vc-install "https://github.com/stevemolitor/claude-code.el"))
+
+(unless (package-installed-p 'vterm)
+  (package-refresh-contents)
+  (package-install 'vterm))
+
+(require 'claude-code)
+(setq claude-code-terminal-backend 'vterm)
+(claude-code-mode)
+(global-set-key (kbd "C-c c") claude-code-command-map)
+
 (require 'project)
 
 (defun project-find-go-module (dir)
@@ -549,27 +574,38 @@
 
 (add-hook 'project-find-functions #'project-find-go-module)
 
-;; Optional: load other packages before eglot to enable eglot integrations.
+;; =============
+;; company 补全配置
+;; =============
 (require 'company)
-(require 'yasnippet)
+(setq company-idle-delay 0.1)             ; 输入后 0.1 秒弹出补全
+(setq company-minimum-prefix-length 1)    ; 输入 1 个字符即触发
+(setq company-tooltip-align-annotations t) ; 对齐注释
+(setq company-show-quick-access t)        ; 显示快捷数字选择
 
+(require 'company-box)
+(add-hook 'company-mode-hook 'company-box-mode) ; 下拉补全 UI
+
+(require 'yasnippet)
+(yas-global-mode 1)
+
+;; =============
+;; Go 开发配置
+;; =============
 (require 'go-mode)
 (require 'eglot)
-(add-hook 'go-mode-hook 'eglot-ensure)
-;; 针对 go-mode 设置缩进为 4 个空格
+
 (add-hook 'go-mode-hook
           (lambda ()
-            (setq indent-tabs-mode t)    ; 使用 Tab 字符
-            (setq tab-width 4)               ; Tab 显示宽度为 4（可选）
-            (setq c-basic-offset 4)          ; C-like 缩进基础单位（go-mode 基于此）
-            (setq go-tab-width 4)))          ; go-mode 特有变量（部分版本支持）
-(add-hook 'go-mode-hook 'company-mode)
-(require 'company-box)
-(add-hook 'go-mode-hook 'company-box)
-
-;; Optional: install eglot-format-buffer as a save hook.
-;; The depth of -10 places this before eglot's willSave notification,
-;; so that notification reports the actual contents that will be saved.
-(defun eglot-format-buffer-before-save ()
-  (add-hook 'before-save-hook #'eglot-format-buffer -10 t))
-(add-hook 'go-mode-hook #'eglot-format-buffer-before-save)
+            (eglot-ensure)                     ; LSP 补全
+            (company-mode 1)                   ; 启用 company
+            (setq indent-tabs-mode t)          ; 使用 Tab 字符
+            (setq tab-width 4)                 ; Tab 显示宽度为 4
+            (setq c-basic-offset 4)
+            (setq go-tab-width 4)
+            ;; gofmt on save (通过 eglot/gopls)
+            (add-hook 'before-save-hook #'eglot-format-buffer -10 t)
+            ;; goimports: 保存时自动整理 import
+            (setq-local eglot-workspace-configuration
+                        '(:gopls (:gofumpt t
+                                  :staticcheck t)))))
